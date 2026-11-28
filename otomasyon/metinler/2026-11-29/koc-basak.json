@@ -1,0 +1,138 @@
+{
+ "dateLabel": "29 Kasım 2026",
+ "coverDate": "29 Kasım 2026 · Pazar",
+ "signs": [
+  {
+   "sign": "koc",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Dart tahtası olan bir kafe bulun, üç atışta kazananı belirleyin."
+    },
+    {
+     "label": "İş",
+     "text": "Kendine bu hafta için cesur bir iş hedefi koy, bir yere yaz."
+    },
+    {
+     "label": "Enerji",
+     "text": "Soğuk havaya aldırma, kapüşonunu giy ve tempolu bir yürüyüş yap."
+    }
+   ],
+   "luckyColor": {
+    "name": "Alev turuncusu",
+    "hex": "#E25822"
+   },
+   "luckyNumber": 9
+  },
+  {
+   "sign": "boga",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Kahvaltıyı yatakta yapın; reçeli o seçsin, çayı sen demle."
+    },
+    {
+     "label": "İş",
+     "text": "Gelecek haftanın market listesini bugünden yaz, israfı azalt."
+    },
+    {
+     "label": "Enerji",
+     "text": "Ilık bir duş al, ardından en yumuşak çoraplarını giyip uzan."
+    }
+   ],
+   "luckyColor": {
+    "name": "Yeşim yeşili",
+    "hex": "#00A86B"
+   },
+   "luckyNumber": 4
+  },
+  {
+   "sign": "ikizler",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Birbirinize beş soruluk tuhaf bir test hazırlayın, sonra cevaplayın."
+    },
+    {
+     "label": "İş",
+     "text": "Bildiğin bir konuda kısa bir yazı taslağı çıkar, başlığını sonra seç."
+    },
+    {
+     "label": "Enerji",
+     "text": "Arkadaş grubuna komik bir anket at, sonuçları akşam paylaş."
+    }
+   ],
+   "luckyColor": {
+    "name": "Ayva sarısı",
+    "hex": "#E3C565"
+   },
+   "luckyNumber": 7
+  },
+  {
+   "sign": "yengec",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Birlikteliğinizin ilk şarkısını açın, mutfakta yavaşça sallanın."
+    },
+    {
+     "label": "İş",
+     "text": "Kiler dolabını gözden geçir, eksikleri telefona not et."
+    },
+    {
+     "label": "Enerji",
+     "text": "Tencerede bir çorba kaynat, buharı mutfağı ısıtırken pencereyi izle."
+    }
+   ],
+   "luckyColor": {
+    "name": "Süt beyazı",
+    "hex": "#FBF8EF"
+   },
+   "luckyNumber": 1
+  },
+  {
+   "sign": "aslan",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Onu bu akşam şık bir yemeğe davet et, rezervasyonu sen yaptır."
+    },
+    {
+     "label": "İş",
+     "text": "Sosyal medya profilindeki eski fotoğrafı güncelle, yenisi seni anlatsın."
+    },
+    {
+     "label": "Enerji",
+     "text": "Güneş görünürse balkona çık, yüzünü on dakika ışığa ver."
+    }
+   ],
+   "luckyColor": {
+    "name": "Altın",
+    "hex": "#D4AF37"
+   },
+   "luckyNumber": 10
+  },
+  {
+   "sign": "basak",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Yapboz kutusunu masaya dök; sen kenarları, o ortayı tamamlasın."
+    },
+    {
+     "label": "İş",
+     "text": "Gelen kutundaki okunmamışları temizle, önemli üçünü yıldızla."
+    },
+    {
+     "label": "Enerji",
+     "text": "Akşam yürüyüşünden sonra bitki çayı demle, ekranı erken kapat."
+    }
+   ],
+   "luckyColor": {
+    "name": "Kum beji",
+    "hex": "#D8C3A5"
+   },
+   "luckyNumber": 3
+  }
+ ]
+}

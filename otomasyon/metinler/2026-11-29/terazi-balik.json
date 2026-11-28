@@ -1,0 +1,138 @@
+{
+ "dateLabel": "29 Kasım 2026",
+ "coverDate": "29 Kasım 2026 · Pazar",
+ "signs": [
+  {
+   "sign": "terazi",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Sinemaya gidin; filmi o seçsin, mısırın boyunu sen belirle."
+    },
+    {
+     "label": "İş",
+     "text": "Çalışma köşene küçük bir bitki ya da güzel bir kupa koy."
+    },
+    {
+     "label": "Enerji",
+     "text": "Parfümlerini sırayla dene, bugünün kokusunu bileğinden seç."
+    }
+   ],
+   "luckyColor": {
+    "name": "Mercan pembesi",
+    "hex": "#F88379"
+   },
+   "luckyNumber": 2
+  },
+  {
+   "sign": "akrep",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Telefonları kapatın, bu akşam yalnızca birbirinizi dinleyin."
+    },
+    {
+     "label": "İş",
+     "text": "Kafanı kurcalayan bir konuyu araştır, üç kaynak okuyup not çıkar."
+    },
+    {
+     "label": "Enerji",
+     "text": "Ağır bir polisiye romanın ilk bölümünü bir oturuşta oku."
+    }
+   ],
+   "luckyColor": {
+    "name": "Kan kırmızısı",
+    "hex": "#8A0303"
+   },
+   "luckyNumber": 11
+  },
+  {
+   "sign": "yay",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Tatil hayali kurun; iki ülke yazın, kura çekip birini seçin."
+    },
+    {
+     "label": "İş",
+     "text": "Dil uygulamasında bugünün dersini bitir, serini bozma."
+    },
+    {
+     "label": "Enerji",
+     "text": "Termosu doldur, şehir dışındaki bir patikada iki saat yürü."
+    }
+   ],
+   "luckyColor": {
+    "name": "İndigo",
+    "hex": "#4B0082"
+   },
+   "luckyNumber": 6
+  },
+  {
+   "sign": "oglak",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Birlikte önümüzdeki ayın bütçesini çıkarın, eğlence payını unutmayın."
+    },
+    {
+     "label": "İş",
+     "text": "Özgeçmişine son bir yılda öğrendiğin iki yeni beceriyi ekle."
+    },
+    {
+     "label": "Enerji",
+     "text": "Erkenden yat, yarın güne dinlenmiş ve sakin başla."
+    }
+   ],
+   "luckyColor": {
+    "name": "Orman yeşili",
+    "hex": "#228B22"
+   },
+   "luckyNumber": 12
+  },
+  {
+   "sign": "kova",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Oyun gecesi düzenleyin, kuralları ikiniz uydurun ve kimse kızmasın."
+    },
+    {
+     "label": "İş",
+     "text": "Sıkıcı bir işi otomatikleştirmenin yolunu ara, bir kısayol bul."
+    },
+    {
+     "label": "Enerji",
+     "text": "Gökyüzü uygulamasını aç, bu gece tepende hangi yıldız var bul."
+    }
+   ],
+   "luckyColor": {
+    "name": "Safir",
+    "hex": "#0F52BA"
+   },
+   "luckyNumber": 8
+  },
+  {
+   "sign": "balik",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Battaniyeye sarılıp birlikte eski bir film izleyin."
+    },
+    {
+     "label": "İş",
+     "text": "Fikirlerini sesli not olarak kaydet, sonra sakin kafayla yazıya dök."
+    },
+    {
+     "label": "Enerji",
+     "text": "Uyumadan önce bir bardak ılık süt iç, yorganı kulaklarına çek."
+    }
+   ],
+   "luckyColor": {
+    "name": "Deniz köpüğü",
+    "hex": "#93E9BE"
+   },
+   "luckyNumber": 5
+  }
+ ]
+}
