@@ -1,0 +1,138 @@
+{
+ "dateLabel": "30 Kasım 2026",
+ "coverDate": "30 Kasım 2026 · Pazartesi",
+ "signs": [
+  {
+   "sign": "terazi",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Aralık için ikinize birer küçük dilek seçin, kâğıda yazın."
+    },
+    {
+     "label": "İş",
+     "text": "Ekipte iki taraf tartışıyorsa ortak noktayı ilk sen göster."
+    },
+    {
+     "label": "Enerji",
+     "text": "Odandaki tabloların yerini değiştir, yeni bir açı yakala."
+    }
+   ],
+   "luckyColor": {
+    "name": "Lila",
+    "hex": "#C8A2C8"
+   },
+   "luckyNumber": 9
+  },
+  {
+   "sign": "akrep",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Bakışlarınla konuş; bu akşam az kelime, çok anlam olsun."
+    },
+    {
+     "label": "İş",
+     "text": "Raporun en zayıf kısmını sen bul, kimse sormadan düzelt."
+    },
+    {
+     "label": "Enerji",
+     "text": "Telefonu yarım saat sessize al, gözlerini kapatıp derin nefes çek."
+    }
+   ],
+   "luckyColor": {
+    "name": "Bordo",
+    "hex": "#800020"
+   },
+   "luckyNumber": 4
+  },
+  {
+   "sign": "yay",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Birbirinize yabancı bir dilde günaydın demeyi öğretin."
+    },
+    {
+     "label": "İş",
+     "text": "İşe giderken farklı bir güzergâh dene, kafanda yeni fikir açılsın."
+    },
+    {
+     "label": "Enerji",
+     "text": "Spor çantanı akşamdan hazırla, işten çıkınca salona uğra."
+    }
+   ],
+   "luckyColor": {
+    "name": "Erguvan",
+    "hex": "#A94E8F"
+   },
+   "luckyNumber": 12
+  },
+  {
+   "sign": "oglak",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Aralığın ilk cumartesisini ikiniz için şimdiden takvime işle."
+    },
+    {
+     "label": "İş",
+     "text": "Ayın son gününde kasım hedeflerine bak, bitenlere tik at."
+    },
+    {
+     "label": "Enerji",
+     "text": "Sabah erken kalk, şehir uyanmadan sessiz bir yürüyüş yap."
+    }
+   ],
+   "luckyColor": {
+    "name": "Grafit",
+    "hex": "#41424C"
+   },
+   "luckyNumber": 7
+  },
+  {
+   "sign": "kova",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Denemediğiniz bir mutfaktan yemek söyleyin, ilk lokmayı paylaşın."
+    },
+    {
+     "label": "İş",
+     "text": "Ekip sohbetine haftanın tek sorusunu bırak, cevapları derle."
+    },
+    {
+     "label": "Enerji",
+     "text": "Hiç yürümediğin bir sokaktan eve dön, yeni bir köşe keşfet."
+    }
+   ],
+   "luckyColor": {
+    "name": "Gök mavisi",
+    "hex": "#87CEEB"
+   },
+   "luckyNumber": 2
+  },
+  {
+   "sign": "balik",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Yastığının altına ona küçük bir şiir bırak, sabah bulsun."
+    },
+    {
+     "label": "İş",
+     "text": "Dağınık fikirlerini bir deftere dök, sonra en sevdiğini seç."
+    },
+    {
+     "label": "Enerji",
+     "text": "Duşta en sevdiğin şarkıyı söyle, sesin biraz titrese de."
+    }
+   ],
+   "luckyColor": {
+    "name": "Okyanus mavisi",
+    "hex": "#1F6F8B"
+   },
+   "luckyNumber": 10
+  }
+ ]
+}

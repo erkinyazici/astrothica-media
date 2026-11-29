@@ -1,0 +1,138 @@
+{
+ "dateLabel": "30 Kasım 2026",
+ "coverDate": "30 Kasım 2026 · Pazartesi",
+ "signs": [
+  {
+   "sign": "koc",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Öğle arasında ona kısa bir sesli mesaj at, akşam planını sor."
+    },
+    {
+     "label": "İş",
+     "text": "Haftanın ilk toplantısında söz alan ilk kişi sen ol."
+    },
+    {
+     "label": "Enerji",
+     "text": "Bugün otobüsten bir durak önce in, kalan yolu hızlı adımla yürü."
+    }
+   ],
+   "luckyColor": {
+    "name": "Lav kırmızısı",
+    "hex": "#CF1020"
+   },
+   "luckyNumber": 6
+  },
+  {
+   "sign": "boga",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Eve dönerken onun sevdiği poğaçadan iki tane al."
+    },
+    {
+     "label": "İş",
+     "text": "Masandaki kalemleri ve kâğıtları topla, temiz bir yüzeyle başla."
+    },
+    {
+     "label": "Enerji",
+     "text": "Fırında patates yap, üstüne kekik ve biraz pul biber serp."
+    }
+   ],
+   "luckyColor": {
+    "name": "Adaçayı yeşili",
+    "hex": "#9CAF88"
+   },
+   "luckyNumber": 11
+  },
+  {
+   "sign": "ikizler",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Telefonda ona tekerleme söylet, ilk takılan tatlı ısmarlasın."
+    },
+    {
+     "label": "İş",
+     "text": "Yarım kalan e-postaları sabahın ilk yarım saatinde cevapla."
+    },
+    {
+     "label": "Enerji",
+     "text": "Yolda giderken yeni bir podcast bölümü dene, aklında kalanı not al."
+    }
+   ],
+   "luckyColor": {
+    "name": "Nane yeşili",
+    "hex": "#8FD9A8"
+   },
+   "luckyNumber": 3
+  },
+  {
+   "sign": "yengec",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Akşam ona çay koy, gününün nasıl geçtiğini sakince sor."
+    },
+    {
+     "label": "İş",
+     "text": "Pazartesi telaşında ekibe moral olacak bir kurabiye götür."
+    },
+    {
+     "label": "Enerji",
+     "text": "Evin bir köşesinde mum yak, yorganına sarılıp kitap oku."
+    }
+   ],
+   "luckyColor": {
+    "name": "Fildişi",
+    "hex": "#FFFFF0"
+   },
+   "luckyNumber": 8
+  },
+  {
+   "sign": "aslan",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Kapıda onu bir iltifatla karşıla, gülüşünü kaçırma."
+    },
+    {
+     "label": "İş",
+     "text": "Toplantıda fikrini ilk cümlede söyle, sonra ayrıntıya geç."
+    },
+    {
+     "label": "Enerji",
+     "text": "Sevdiğin parfümü sık, en parlak kazağınla güne çık."
+    }
+   ],
+   "luckyColor": {
+    "name": "Bal sarısı",
+    "hex": "#E1A140"
+   },
+   "luckyNumber": 1
+  },
+  {
+   "sign": "basak",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Bulaşığı birlikte yıkayın; sen yıka, o kurulasın, sohbet aksın."
+    },
+    {
+     "label": "İş",
+     "text": "Takvimini renklere ayır; toplantı, odak ve mola belli olsun."
+    },
+    {
+     "label": "Enerji",
+     "text": "Yemekten sonra on dakika binanın çevresinde yürü, kafanı aç."
+    }
+   ],
+   "luckyColor": {
+    "name": "Zeytin yeşili",
+    "hex": "#708238"
+   },
+   "luckyNumber": 5
+  }
+ ]
+}
