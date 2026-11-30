@@ -1,0 +1,138 @@
+{
+ "dateLabel": "1 Aralık 2026",
+ "coverDate": "1 Aralık 2026 · Salı",
+ "signs": [
+  {
+   "sign": "terazi",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Birlikte bir tatlı tarifi seçin, ölçüleri o tutsun."
+    },
+    {
+     "label": "İş",
+     "text": "Kararsız kaldığın konuda artı eksi listesi çıkar."
+    },
+    {
+     "label": "Enerji",
+     "text": "Gardırobunda renkleri ton ton diz, sabah seçmek kolaylaşsın."
+    }
+   ],
+   "luckyColor": {
+    "name": "Leylak",
+    "hex": "#C8A2C8"
+   },
+   "luckyNumber": 6
+  },
+  {
+   "sign": "akrep",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Sırrını ona sen aç, karşılığında onunkini dinle."
+    },
+    {
+     "label": "İş",
+     "text": "Faturaları tek tek kontrol et, gözden kaçan kalemi yakala."
+    },
+    {
+     "label": "Enerji",
+     "text": "Loş ışıkta on dakika günlük tut, günü kâğıda boşalt."
+    }
+   ],
+   "luckyColor": {
+    "name": "Patlıcan moru",
+    "hex": "#614051"
+   },
+   "luckyNumber": 11
+  },
+  {
+   "sign": "yay",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Gezi anılarınızdan birini canlandırın, sonraki rotayı konuşun."
+    },
+    {
+     "label": "İş",
+     "text": "Sektöründen yurt dışında bir uzmanı takip etmeye başla."
+    },
+    {
+     "label": "Enerji",
+     "text": "Kalın montunu giy, hava ne olursa olsun biraz dışarı çık."
+    }
+   ],
+   "luckyColor": {
+    "name": "Lacivert",
+    "hex": "#1C2951"
+   },
+   "luckyNumber": 3
+  },
+  {
+   "sign": "oglak",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Yılbaşı planını şimdiden konuşun, tarih kesinleşsin."
+    },
+    {
+     "label": "İş",
+     "text": "Kalan haftaların hedeflerini bugünden ajandana yerleştir."
+    },
+    {
+     "label": "Enerji",
+     "text": "Sıcak su torbasını sırtına koy, kitabınla erken uzan."
+    }
+   ],
+   "luckyColor": {
+    "name": "Füme",
+    "hex": "#5F6368"
+   },
+   "luckyNumber": 8
+  },
+  {
+   "sign": "kova",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Ona ilginç bir belgesel öner, izledikten sonra tartışın."
+    },
+    {
+     "label": "İş",
+     "text": "Pratik bir kısayol bul, tekrarlayan işi otomatiğe bağla."
+    },
+    {
+     "label": "Enerji",
+     "text": "Yürüyüşte her sokakta farklı bir ağaç türü saymayı dene."
+    }
+   ],
+   "luckyColor": {
+    "name": "Buz mavisi",
+    "hex": "#A5F2F3"
+   },
+   "luckyNumber": 5
+  },
+  {
+   "sign": "balik",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Not defterinin son sayfasına ona dair güzel bir anı yaz."
+    },
+    {
+     "label": "İş",
+     "text": "Hayalindeki işin bir taslağını çiz, renkli kalem kullan."
+    },
+    {
+     "label": "Enerji",
+     "text": "Akvaryum videosu aç, balıkları izleyerek beş dakika dinlen."
+    }
+   ],
+   "luckyColor": {
+    "name": "Turkuaz",
+    "hex": "#40E0D0"
+   },
+   "luckyNumber": 1
+  }
+ ]
+}

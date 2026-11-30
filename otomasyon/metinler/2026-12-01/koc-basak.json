@@ -1,0 +1,138 @@
+{
+ "dateLabel": "1 Aralık 2026",
+ "coverDate": "1 Aralık 2026 · Salı",
+ "signs": [
+  {
+   "sign": "koc",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Mesajına geç cevap verdiyse sitem etme, akşam kendin ara."
+    },
+    {
+     "label": "İş",
+     "text": "Salı öğleden önce en zor işi bitir, gerisi hafif gelsin."
+    },
+    {
+     "label": "Enerji",
+     "text": "On şınavla güne başla, ardından buz gibi suyla yüzünü yıka."
+    }
+   ],
+   "luckyColor": {
+    "name": "Karmen",
+    "hex": "#B0122A"
+   },
+   "luckyNumber": 9
+  },
+  {
+   "sign": "boga",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Kışlık battaniyeyi çıkarın, film seçimini ona bırak."
+    },
+    {
+     "label": "İş",
+     "text": "Aylık sabit giderlerini bir listeye yaz, sürpriz kalmasın."
+    },
+    {
+     "label": "Enerji",
+     "text": "Mercimek çorbasına limon sık, yanına kızarmış ekmek koy."
+    }
+   ],
+   "luckyColor": {
+    "name": "Fıstık yeşili",
+    "hex": "#93C572"
+   },
+   "luckyNumber": 4
+  },
+  {
+   "sign": "ikizler",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Emojilerle ona gününü anlat, o da ne olduğunu tahmin etsin."
+    },
+    {
+     "label": "İş",
+     "text": "Toplantı notlarını madde madde yaz, kimin ne yapacağını ekle."
+    },
+    {
+     "label": "Enerji",
+     "text": "Bulmaca çöz; öğle arasında bir sudoku bitirmeyi dene."
+    }
+   ],
+   "luckyColor": {
+    "name": "Pastel sarı",
+    "hex": "#FDFD96"
+   },
+   "luckyNumber": 7
+  },
+  {
+   "sign": "yengec",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Mutfak alışverişine birlikte çıkın, sepete birer sürpriz atın."
+    },
+    {
+     "label": "İş",
+     "text": "Ekip kanalına herkesin işine yarayacak bir ipucu bırak."
+    },
+    {
+     "label": "Enerji",
+     "text": "Ihlamur demle, bal ekle, akşamı ağır çekimde geçir."
+    }
+   ],
+   "luckyColor": {
+    "name": "Kar beyazı",
+    "hex": "#FFFAFA"
+   },
+   "luckyNumber": 2
+  },
+  {
+   "sign": "aslan",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Akşam yemeğini sen ısmarla, restoranı da sen seç."
+    },
+    {
+     "label": "İş",
+     "text": "Projende emeği geçen herkesin adını tek tek an."
+    },
+    {
+     "label": "Enerji",
+     "text": "Göğsünü dik tut, koridorda podyumdaymış gibi yürü."
+    }
+   ],
+   "luckyColor": {
+    "name": "Hardal sarısı",
+    "hex": "#E1AD01"
+   },
+   "luckyNumber": 10
+  },
+  {
+   "sign": "basak",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Onun gününden bir ayrıntıyı hatırla, akşam ona geri sor."
+    },
+    {
+     "label": "İş",
+     "text": "Dosya adlarını tarihle başlat, klasör karmaşası bitsin."
+    },
+    {
+     "label": "Enerji",
+     "text": "Çekmecedeki kullanılmayan kabloları ayıkla, yer aç."
+    }
+   ],
+   "luckyColor": {
+    "name": "Haki",
+    "hex": "#A89F68"
+   },
+   "luckyNumber": 12
+  }
+ ]
+}
