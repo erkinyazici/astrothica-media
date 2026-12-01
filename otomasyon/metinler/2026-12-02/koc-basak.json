@@ -1,0 +1,138 @@
+{
+ "dateLabel": "2 Aralık 2026",
+ "coverDate": "2 Aralık 2026 · Çarşamba",
+ "signs": [
+  {
+   "sign": "koc",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Yolda gördüğün komik bir şeyin fotoğrafını ona hemen gönder."
+    },
+    {
+     "label": "İş",
+     "text": "Teklifini bekletme; fiyatı söyle, cevabı öğleden önce iste."
+    },
+    {
+     "label": "Enerji",
+     "text": "Gölge boksu yap; üç turda yumruklarını havaya savur."
+    }
+   ],
+   "luckyColor": {
+    "name": "Yakut",
+    "hex": "#9B111E"
+   },
+   "luckyNumber": 3
+  },
+  {
+   "sign": "boga",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Mahalle pastanesinden onun sevdiği kurabiyeden yarım kilo al."
+    },
+    {
+     "label": "İş",
+     "text": "Masrafları kuruşu kuruşuna kaydet, ay sonu hesabın rahatlasın."
+    },
+    {
+     "label": "Enerji",
+     "text": "Sıcak bir duşun ardından ayaklarına kremle masaj yap."
+    }
+   ],
+   "luckyColor": {
+    "name": "Zümrüt yeşili",
+    "hex": "#50C878"
+   },
+   "luckyNumber": 6
+  },
+  {
+   "sign": "ikizler",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Bilmece sor, bilemezse akşam bulaşığı o yıkasın."
+    },
+    {
+     "label": "İş",
+     "text": "Telefonla halledebileceğin konuyu yazışmaya boğma, ara geç."
+    },
+    {
+     "label": "Enerji",
+     "text": "Yeni bir radyo kanalı keşfet, tanımadığın şarkılara eşlik et."
+    }
+   ],
+   "luckyColor": {
+    "name": "Safran sarısı",
+    "hex": "#F4C430"
+   },
+   "luckyNumber": 11
+  },
+  {
+   "sign": "yengec",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Kapıdan girince sarıl, gününü sormadan önce bir dakika bekle."
+    },
+    {
+     "label": "İş",
+     "text": "Takvimine iş arkadaşlarının doğum günlerini işle, kimse unutulmasın."
+    },
+    {
+     "label": "Enerji",
+     "text": "Erken saatte perdeleri kapat, sıcak bir çorbayla dinlen."
+    }
+   ],
+   "luckyColor": {
+    "name": "Krem",
+    "hex": "#FFFDD0"
+   },
+   "luckyNumber": 7
+  },
+  {
+   "sign": "aslan",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Başarısını arkadaşlarının önünde kutla, alkışı ona ver."
+    },
+    {
+     "label": "İş",
+     "text": "Sunumunun ilk cümlesini ezberle, toplantıya güvenle gir."
+    },
+    {
+     "label": "Enerji",
+     "text": "Ünlü biri gibi giyin, koridorda flaşları hayal ederek yürü."
+    }
+   ],
+   "luckyColor": {
+    "name": "Güneş sarısı",
+    "hex": "#FFC512"
+   },
+   "luckyNumber": 1
+  },
+  {
+   "sign": "basak",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Sevgilinin çantasına en sevdiği çikolatayı sessizce sıkıştır."
+    },
+    {
+     "label": "İş",
+     "text": "Yapılacaklar listesinden üç maddeyi seç, gerisini yarına taşı."
+    },
+    {
+     "label": "Enerji",
+     "text": "Öğle yemeğinden sonra on beş dakika yürü, telefonu cebinde tut."
+    }
+   ],
+   "luckyColor": {
+    "name": "Yosun yeşili",
+    "hex": "#8A9A5B"
+   },
+   "luckyNumber": 5
+  }
+ ]
+}
