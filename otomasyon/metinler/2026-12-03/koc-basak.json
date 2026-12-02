@@ -1,0 +1,138 @@
+{
+ "dateLabel": "3 Aralık 2026",
+ "coverDate": "3 Aralık 2026 · Perşembe",
+ "signs": [
+  {
+   "sign": "koc",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Akşam yürüyüşünde elini tut, adımlarını onunkine uydur."
+    },
+    {
+     "label": "İş",
+     "text": "Takıldığın e-postayı iki cümleye indir ve hemen gönder."
+    },
+    {
+     "label": "Enerji",
+     "text": "Merdivenleri koşar adım çık, nefesini tepede topla."
+    }
+   ],
+   "luckyColor": {
+    "name": "Domates kırmızısı",
+    "hex": "#FF6347"
+   },
+   "luckyNumber": 8
+  },
+  {
+   "sign": "boga",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Pazardan mandalina al, birini soyup dilimlerini onunla paylaş."
+    },
+    {
+     "label": "İş",
+     "text": "Dolabındaki eski dosyaları ayıkla, masanda nefes alacak yer aç."
+    },
+    {
+     "label": "Enerji",
+     "text": "Ellerini ılık suda bekletip parmaklarını tek tek esnet."
+    }
+   ],
+   "luckyColor": {
+    "name": "Çam yeşili",
+    "hex": "#01796F"
+   },
+   "luckyNumber": 2
+  },
+  {
+   "sign": "ikizler",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Üç farklı dilde günaydın yaz, en çok hangisine güldüğünü sor."
+    },
+    {
+     "label": "İş",
+     "text": "Toplantıda konuşulanları beş maddelik bir özete çevir, ekiple paylaş."
+    },
+    {
+     "label": "Enerji",
+     "text": "Yürürken tabelalardaki harflerle kafandan yeni kelimeler türet."
+    }
+   ],
+   "luckyColor": {
+    "name": "Muz sarısı",
+    "hex": "#FFE135"
+   },
+   "luckyNumber": 5
+  },
+  {
+   "sign": "yengec",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Çocukluk fotoğraflarını çıkar, her birinin hikâyesini ona anlat."
+    },
+    {
+     "label": "İş",
+     "text": "Uzun zamandır görüşmediğin bir müşteriyi ara, hatırını sor."
+    },
+    {
+     "label": "Enerji",
+     "text": "Kurabiye hamuru yoğur, fırının kokusu evi doldursun."
+    }
+   ],
+   "luckyColor": {
+    "name": "Bulut beyazı",
+    "hex": "#F2F3F4"
+   },
+   "luckyNumber": 9
+  },
+  {
+   "sign": "aslan",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Saçını özenle tara, onun sevdiği kokuyu sürüp buluşmaya git."
+    },
+    {
+     "label": "İş",
+     "text": "Bu hafta yaptığın işi yöneticine iki cümleyle kendin anlat."
+    },
+    {
+     "label": "Enerji",
+     "text": "Omuzlarını dikleştir, yürürken çeneni bir parmak yukarı kaldır."
+    }
+   ],
+   "luckyColor": {
+    "name": "Amber",
+    "hex": "#FFBF00"
+   },
+   "luckyNumber": 4
+  },
+  {
+   "sign": "basak",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Küçük bir kâğıda teşekkür yaz, kahve fincanının yanına koy."
+    },
+    {
+     "label": "İş",
+     "text": "Tekrarlayan bir işin için kısa bir kontrol listesi hazırla."
+    },
+    {
+     "label": "Enerji",
+     "text": "Çekmeceni boşalt, yalnızca kullandıklarını geri yerleştir."
+    }
+   ],
+   "luckyColor": {
+    "name": "Tarçın",
+    "hex": "#D2691E"
+   },
+   "luckyNumber": 11
+  }
+ ]
+}

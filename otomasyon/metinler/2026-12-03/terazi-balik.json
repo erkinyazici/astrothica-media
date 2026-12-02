@@ -1,0 +1,138 @@
+{
+ "dateLabel": "3 Aralık 2026",
+ "coverDate": "3 Aralık 2026 · Perşembe",
+ "signs": [
+  {
+   "sign": "terazi",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Onun seçtiği restorana itiraz etmeden git, menüyü de ona bırak."
+    },
+    {
+     "label": "İş",
+     "text": "Anlaşmazlık yaşayan iki iş arkadaşını aynı kahve molasında buluştur."
+    },
+    {
+     "label": "Enerji",
+     "text": "Vazoya birkaç dal okaliptüs koy, odanın havası değişsin."
+    }
+   ],
+   "luckyColor": {
+    "name": "Pudra pembesi",
+    "hex": "#F4C2C2"
+   },
+   "luckyNumber": 3
+  },
+  {
+   "sign": "akrep",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Lakap tak ona; gün boyu sadece o isimle seslen."
+    },
+    {
+     "label": "İş",
+     "text": "Önemli dosyalarına şifre koy, kimlerin erişebildiğine bak."
+    },
+    {
+     "label": "Enerji",
+     "text": "Koyu renk bir defter al, aklındakileri kimse okumayacakmış gibi yaz."
+    }
+   ],
+   "luckyColor": {
+    "name": "Mürdüm",
+    "hex": "#5A1F3C"
+   },
+   "luckyNumber": 7
+  },
+  {
+   "sign": "yay",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Birlikte yabancı bir dil kursuna yazılmayı teklif et, ilk dersi seç."
+    },
+    {
+     "label": "İş",
+     "text": "Yabancı bir meslektaşına bugün kısa bir merhaba yaz."
+    },
+    {
+     "label": "Enerji",
+     "text": "Atlama ipi al, beş dakikalık bir turla güne zıplayarak başla."
+    }
+   ],
+   "luckyColor": {
+    "name": "Ametist",
+    "hex": "#9966CC"
+   },
+   "luckyNumber": 10
+  },
+  {
+   "sign": "oglak",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Takvimine onunla bir akşam yemeği yaz, iptal etmeyeceğine söz ver."
+    },
+    {
+     "label": "İş",
+     "text": "Yıl sonu hedeflerine bak, kalan dört haftayı parçalara böl."
+    },
+    {
+     "label": "Enerji",
+     "text": "Sırtını duvara yasla, omuzlarını geriye açıp derin nefes al."
+    }
+   ],
+   "luckyColor": {
+    "name": "Kurşun grisi",
+    "hex": "#4B5157"
+   },
+   "luckyNumber": 1
+  },
+  {
+   "sign": "kova",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Onu hiç gitmediğiniz bir sergiye ya da atölyeye sürpriz götür."
+    },
+    {
+     "label": "İş",
+     "text": "Kimsenin denemediği bir aracı bul, ekibe beş dakikada göster."
+    },
+    {
+     "label": "Enerji",
+     "text": "Gökyüzüne bak, yıldızları bir uygulamayla tek tek tanı."
+    }
+   ],
+   "luckyColor": {
+    "name": "Metalik mavi",
+    "hex": "#32527B"
+   },
+   "luckyNumber": 12
+  },
+  {
+   "sign": "balik",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Rüyanı ona anlat, birlikte ne anlama geldiğini tahmin edin."
+    },
+    {
+     "label": "İş",
+     "text": "İşte sezgine güven; ilk aklına gelen başlığı taslağa yaz."
+    },
+    {
+     "label": "Enerji",
+     "text": "Suluboya kâğıdını ıslat, renklerin kendi kendine yayılmasını izle."
+    }
+   ],
+   "luckyColor": {
+    "name": "Lagün mavisi",
+    "hex": "#3FA9B5"
+   },
+   "luckyNumber": 6
+  }
+ ]
+}
