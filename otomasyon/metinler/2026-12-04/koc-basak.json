@@ -1,0 +1,138 @@
+{
+ "dateLabel": "4 Aralık 2026",
+ "coverDate": "4 Aralık 2026 · Cuma",
+ "signs": [
+  {
+   "sign": "koc",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Langırt maçı teklif et, skor tabelasını peçeteye tutun."
+    },
+    {
+     "label": "İş",
+     "text": "Ertelenmiş telefonu ilk saatte aç, konuyu beş dakikada bağla."
+    },
+    {
+     "label": "Enerji",
+     "text": "Sabah duşunun son otuz saniyesini serin suyla bitir."
+    }
+   ],
+   "luckyColor": {
+    "name": "Kiraz kırmızısı",
+    "hex": "#D2042D"
+   },
+   "luckyNumber": 5
+  },
+  {
+   "sign": "boga",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Kadife bir gömlek seç, onun dokunmasına izin ver."
+    },
+    {
+     "label": "İş",
+     "text": "Bütçe tablona aralığın hediye kalemini şimdiden ekle."
+    },
+    {
+     "label": "Enerji",
+     "text": "Kestane kebap al, sıcaklığını avuçlarında hisset."
+    }
+   ],
+   "luckyColor": {
+    "name": "Avokado yeşili",
+    "hex": "#568203"
+   },
+   "luckyNumber": 9
+  },
+  {
+   "sign": "ikizler",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Ona iki doğru bir yalan anlat, hangisinin uydurma olduğunu bulsun."
+    },
+    {
+     "label": "İş",
+     "text": "Farklı ekiplerden üç kişiye kısa bir soru sor, ağını genişlet."
+    },
+    {
+     "label": "Enerji",
+     "text": "Podcast açıp bulaşığı yıka, iki işi aynı anda keyifle bitir."
+    }
+   ],
+   "luckyColor": {
+    "name": "Limon sarısı",
+    "hex": "#FFF44F"
+   },
+   "luckyNumber": 3
+  },
+  {
+   "sign": "yengec",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Annenin bir yemek tarifini sor, akşam onunla birlikte pişirin."
+    },
+    {
+     "label": "İş",
+     "text": "Ofiste yeni başlayan kişiye mutfağın yerini sen göster."
+    },
+    {
+     "label": "Enerji",
+     "text": "Kalorifer yanında bir kâse su bırak, havası nemlensin."
+    }
+   ],
+   "luckyColor": {
+    "name": "Sedef",
+    "hex": "#EAE0C8"
+   },
+   "luckyNumber": 12
+  },
+  {
+   "sign": "aslan",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Sevdiği şarkıcının konser tarihini araştır, iki bilet sor."
+    },
+    {
+     "label": "İş",
+     "text": "Yaptığın işin önce-sonra hâlini göster, emeğini saklama."
+    },
+    {
+     "label": "Enerji",
+     "text": "Kahkahanı saklama; komik bir video açıp sesli sesli gül."
+    }
+   ],
+   "luckyColor": {
+    "name": "Bakır",
+    "hex": "#B87333"
+   },
+   "luckyNumber": 7
+  },
+  {
+   "sign": "basak",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Pazar yemeği için sevdiği malzemeleri listele, alışverişi ona sorma."
+    },
+    {
+     "label": "İş",
+     "text": "Bir sunum slaytını sadeleştir, her sayfada tek bir fikir kalsın."
+    },
+    {
+     "label": "Enerji",
+     "text": "Bitki çayını demlerken telefonunu başka odada bırak."
+    }
+   ],
+   "luckyColor": {
+    "name": "Ceviz",
+    "hex": "#773F1A"
+   },
+   "luckyNumber": 2
+  }
+ ]
+}

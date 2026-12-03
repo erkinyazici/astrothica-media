@@ -1,0 +1,138 @@
+{
+ "dateLabel": "4 Aralık 2026",
+ "coverDate": "4 Aralık 2026 · Cuma",
+ "signs": [
+  {
+   "sign": "terazi",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Bugün iltifatı bol tut, saçını da gülüşünü de öv."
+    },
+    {
+     "label": "İş",
+     "text": "İki seçenek arasında kaldıysan yazı tura at, içinden geçeni fark et."
+    },
+    {
+     "label": "Enerji",
+     "text": "Pastel bir atkı tak, renginin montunla uyumuna dikkat et."
+    }
+   ],
+   "luckyColor": {
+    "name": "Gül kurusu",
+    "hex": "#C08081"
+   },
+   "luckyNumber": 10
+  },
+  {
+   "sign": "akrep",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Gözlerini kapatıp elini tut, aklından geçeni tahmin etmesini iste."
+    },
+    {
+     "label": "İş",
+     "text": "Çözülmemiş bir hatanın izini sür, kaynağını bulmadan bırakma."
+    },
+    {
+     "label": "Enerji",
+     "text": "Polisiye bir romana başla, ilk bölümde katili tahmin et."
+    }
+   ],
+   "luckyColor": {
+    "name": "Şarap kırmızısı",
+    "hex": "#722F37"
+   },
+   "luckyNumber": 1
+  },
+  {
+   "sign": "yay",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Hafta sonu için iki saatlik bir kaçamak rotası çiz, ona sür."
+    },
+    {
+     "label": "İş",
+     "text": "Yeni bir dilde iş e-postası kalıplarını çalış, birini dene."
+    },
+    {
+     "label": "Enerji",
+     "text": "Dışarıda ısınmadan önce bacaklarını esnet, sonra tempolu yürü."
+    }
+   ],
+   "luckyColor": {
+    "name": "Kraliyet mavisi",
+    "hex": "#4169E1"
+   },
+   "luckyNumber": 8
+  },
+  {
+   "sign": "oglak",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Küçük bir sözünü bugün sessizce yerine getir, hatırlatma bekleme."
+    },
+    {
+     "label": "İş",
+     "text": "Masanın kablolarını topla, ekranı göz hizasına yükselt."
+    },
+    {
+     "label": "Enerji",
+     "text": "Tek ayak üstünde diş fırçala, dengen sabaha uyansın."
+    }
+   ],
+   "luckyColor": {
+    "name": "Antrasit",
+    "hex": "#383E42"
+   },
+   "luckyNumber": 4
+  },
+  {
+   "sign": "kova",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "On yıl sonrasından ona bir mektup yaz, zarfı bugün ver."
+    },
+    {
+     "label": "İş",
+     "text": "Toplantıya bir soru listesiyle gir, en tuhafını ilk sor."
+    },
+    {
+     "label": "Enerji",
+     "text": "Bildiğin yoldan değil, hiç binmediğin bir otobüsle eve dön."
+    }
+   ],
+   "luckyColor": {
+    "name": "Camgöbeği",
+    "hex": "#00B7EB"
+   },
+   "luckyNumber": 11
+  },
+  {
+   "sign": "balik",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Sevdiğin bir şiiri sesli oku, kaydedip ona gönder."
+    },
+    {
+     "label": "İş",
+     "text": "Yaratıcı işe başlamadan önce sakin bir enstrümantal müzik aç."
+    },
+    {
+     "label": "Enerji",
+     "text": "Mavi ışıklı bir lamba yak, yağmur sesi eşliğinde yarım saat uzan."
+    }
+   ],
+   "luckyColor": {
+    "name": "Lavanta",
+    "hex": "#B57EDC"
+   },
+   "luckyNumber": 6
+  }
+ ]
+}
