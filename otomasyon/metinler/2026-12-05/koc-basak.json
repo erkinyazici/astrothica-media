@@ -1,0 +1,138 @@
+{
+ "dateLabel": "5 Aralık 2026",
+ "coverDate": "5 Aralık 2026 · Cumartesi",
+ "signs": [
+  {
+   "sign": "koc",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Cumartesi sabahı ona sürpriz bir kahvaltı tabağı hazırla."
+    },
+    {
+     "label": "İş",
+     "text": "Haftadan yarım kalan tek bir işi öğleden önce kapat."
+    },
+    {
+     "label": "Enerji",
+     "text": "Buz pistine git, düşsen de gülerek yeniden kalk."
+    }
+   ],
+   "luckyColor": {
+    "name": "Nar kırmızısı",
+    "hex": "#B22234"
+   },
+   "luckyNumber": 8
+  },
+  {
+   "sign": "boga",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Fırından sıcak poğaça al, kahvaltıyı yorganın altında yapın."
+    },
+    {
+     "label": "İş",
+     "text": "Biriktirdiğin faturaları tek bir klasöre diz, içini ferahlat."
+    },
+    {
+     "label": "Enerji",
+     "text": "Kalın çoraplarını giy, sıcak bir kakaoyla pencere önüne otur."
+    }
+   ],
+   "luckyColor": {
+    "name": "Defne yeşili",
+    "hex": "#5C7A3B"
+   },
+   "luckyNumber": 4
+  },
+  {
+   "sign": "ikizler",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Birlikte bulmaca çözün, zor kelimede ipucunu ondan iste."
+    },
+    {
+     "label": "İş",
+     "text": "Tarayıcıdaki açık sekmeleri temizle, gerekli üçünü yer imine ekle."
+    },
+    {
+     "label": "Enerji",
+     "text": "Sahafta bir saat gezin, kapağı tuhaf olan kitabı seç."
+    }
+   ],
+   "luckyColor": {
+    "name": "Kanarya sarısı",
+    "hex": "#FFEF00"
+   },
+   "luckyNumber": 11
+  },
+  {
+   "sign": "yengec",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Battaniyeyi paylaşın, çocukken izlediğin bir çizgi filmi açın."
+    },
+    {
+     "label": "İş",
+     "text": "Ekipten sessiz kalan birine nasıl olduğunu soran bir mesaj at."
+    },
+    {
+     "label": "Enerji",
+     "text": "Mercimek çorbası pişir, bir kâsesini komşuna götür."
+    }
+   ],
+   "luckyColor": {
+    "name": "İnci beyazı",
+    "hex": "#F0EAD6"
+   },
+   "luckyNumber": 2
+  },
+  {
+   "sign": "aslan",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Karaoke gecesine gidin, düete mikrofonu ilk sen al."
+    },
+    {
+     "label": "İş",
+     "text": "Portfolyona son işini ekle, neyi başardığını tek cümleyle yaz."
+    },
+    {
+     "label": "Enerji",
+     "text": "Spor salonunda en ağır setini dene, bitince kendini alkışla."
+    }
+   ],
+   "luckyColor": {
+    "name": "Mandalina",
+    "hex": "#F28500"
+   },
+   "luckyNumber": 1
+  },
+  {
+   "sign": "basak",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Semt pazarında tezgâhları dolaşın, mandalinaları o seçsin."
+    },
+    {
+     "label": "İş",
+     "text": "Şifrelerini güncelle, iki adımlı doğrulamayı bugün aç."
+    },
+    {
+     "label": "Enerji",
+     "text": "Çekmeceyi aç, kurumuş kalemleri ve bitmiş pilleri ayıkla."
+    }
+   ],
+   "luckyColor": {
+    "name": "Fındık",
+    "hex": "#A67B5B"
+   },
+   "luckyNumber": 6
+  }
+ ]
+}

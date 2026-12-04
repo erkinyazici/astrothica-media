@@ -1,0 +1,138 @@
+{
+ "dateLabel": "5 Aralık 2026",
+ "coverDate": "5 Aralık 2026 · Cumartesi",
+ "signs": [
+  {
+   "sign": "terazi",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Sergi gezisi planla, en sevdiğiniz tabloyu ikiniz ayrı ayrı seçin."
+    },
+    {
+     "label": "İş",
+     "text": "Masana küçük bir saksı çiçeği koy, gözün yeşille dinlensin."
+    },
+    {
+     "label": "Enerji",
+     "text": "Yüzüne nemlendirici bir maske sür, on dakika sadece uzan."
+    }
+   ],
+   "luckyColor": {
+    "name": "Somon",
+    "hex": "#FA8072"
+   },
+   "luckyNumber": 7
+  },
+  {
+   "sign": "akrep",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Kalabalıkta ikinizin anlayacağı gizli bir el işareti uydurun."
+    },
+    {
+     "label": "İş",
+     "text": "Sözleşmelerin ince yazılarını oku, şüpheli maddeyi işaretle."
+    },
+    {
+     "label": "Enerji",
+     "text": "Hamama ya da saunaya git, sıcağın içinde iyice gevşe."
+    }
+   ],
+   "luckyColor": {
+    "name": "Erik moru",
+    "hex": "#5E2750"
+   },
+   "luckyNumber": 9
+  },
+  {
+   "sign": "yay",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Yakın bir köye günübirlik çıkın, yolda yerel peynir alın."
+    },
+    {
+     "label": "İş",
+     "text": "Sektör dışından birine kahve ısmarla, işini anlatırken dinle."
+    },
+    {
+     "label": "Enerji",
+     "text": "Kar yağdıysa botlarını giy, yağmadıysa en yakın tepeye çık."
+    }
+   ],
+   "luckyColor": {
+    "name": "Kobalt mavisi",
+    "hex": "#0047AB"
+   },
+   "luckyNumber": 3
+  },
+  {
+   "sign": "oglak",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Gıcırdayan kapıyı ya da damlayan musluğu beraber onarın."
+    },
+    {
+     "label": "İş",
+     "text": "Aralık sonuna kadar bitecek hedefleri bir kâğıda sırala."
+    },
+    {
+     "label": "Enerji",
+     "text": "Erken kalk, sessiz sokaklarda elinde çayla yürü."
+    }
+   ],
+   "luckyColor": {
+    "name": "Taş grisi",
+    "hex": "#7D7F7D"
+   },
+   "luckyNumber": 10
+  },
+  {
+   "sign": "kova",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Planetaryuma gidin, yıldız haritasında onun burcunu bul."
+    },
+    {
+     "label": "İş",
+     "text": "Kullandığın bir uygulamada işini hızlandıracak kısayolu keşfet."
+    },
+    {
+     "label": "Enerji",
+     "text": "Gönüllü olarak bir hayvan barınağında iki saat geçir."
+    }
+   ],
+   "luckyColor": {
+    "name": "Akuamarin",
+    "hex": "#7FFFD4"
+   },
+   "luckyNumber": 12
+  },
+  {
+   "sign": "balik",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Yağmurlu camın önünde ona en sevdiğin filmi izlet."
+    },
+    {
+     "label": "İş",
+     "text": "Kilden küçük bir figür yoğur, ellerin çalışırken fikir gelsin."
+    },
+    {
+     "label": "Enerji",
+     "text": "Okyanus belgeseli aç, battaniyeye sarılıp yavaşça nefes al."
+    }
+   ],
+   "luckyColor": {
+    "name": "Opal",
+    "hex": "#A8C3BC"
+   },
+   "luckyNumber": 5
+  }
+ ]
+}
