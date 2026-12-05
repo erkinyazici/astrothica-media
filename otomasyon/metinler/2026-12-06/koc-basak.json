@@ -1,0 +1,138 @@
+{
+ "dateLabel": "6 Aralık 2026",
+ "coverDate": "6 Aralık 2026 · Pazar",
+ "signs": [
+  {
+   "sign": "koc",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Pazar kahvaltısında menemeni o yapsın, sen de tostu kızart."
+    },
+    {
+     "label": "İş",
+     "text": "Yarınki toplantı için iki soru hazırla, cebinde hazır dursun."
+    },
+    {
+     "label": "Enerji",
+     "text": "Parkta ip atla, yüz tekrara ulaşınca kendine alkış tut."
+    }
+   ],
+   "luckyColor": {
+    "name": "Gelincik kırmızısı",
+    "hex": "#E0301E"
+   },
+   "luckyNumber": 3
+  },
+  {
+   "sign": "boga",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Mutfakta beraber hamur yoğurun, ilk gözlemeyi ona ver."
+    },
+    {
+     "label": "İş",
+     "text": "Pazartesi giyeceklerini ütüle, askıda hazır beklesin."
+    },
+    {
+     "label": "Enerji",
+     "text": "Öğleden sonra kısa bir şekerleme yap, perdeleri yarım çek."
+    }
+   ],
+   "luckyColor": {
+    "name": "Çimen yeşili",
+    "hex": "#5A8F29"
+   },
+   "luckyNumber": 7
+  },
+  {
+   "sign": "ikizler",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Sesli mesajla günaydın de, sonuna küçük bir şaka ekle."
+    },
+    {
+     "label": "İş",
+     "text": "Okuma listendeki makalelerden birini bitir, iki notu kaydet."
+    },
+    {
+     "label": "Enerji",
+     "text": "Kelime oyunu indir, akşama kadar rekorunu iki kez kır."
+    }
+   ],
+   "luckyColor": {
+    "name": "Papatya sarısı",
+    "hex": "#F5D547"
+   },
+   "luckyNumber": 5
+  },
+  {
+   "sign": "yengec",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Kapı önünde onu karşıla, paltosunu alıp sıcak çayı uzat."
+    },
+    {
+     "label": "İş",
+     "text": "Önümüzdeki haftanın yemeklerini planla, pazartesiye hazır gir."
+    },
+    {
+     "label": "Enerji",
+     "text": "Kartpostal al, uzaktaki bir akrabana iki satır yaz."
+    }
+   ],
+   "luckyColor": {
+    "name": "Gümüş",
+    "hex": "#C0C0C0"
+   },
+   "luckyNumber": 9
+  },
+  {
+   "sign": "aslan",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Fotoğraf çekimindeymiş gibi poz ver, en iyisini o seçsin."
+    },
+    {
+     "label": "İş",
+     "text": "Yeni haftanın hedefini büyük harflerle yaz, ekranın yanına as."
+    },
+    {
+     "label": "Enerji",
+     "text": "Dans videosu aç, salonda bir koreografiyi baştan sona çalış."
+    }
+   ],
+   "luckyColor": {
+    "name": "Bronz",
+    "hex": "#CD7F32"
+   },
+   "luckyNumber": 12
+  },
+  {
+   "sign": "basak",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Birlikte kahve demleyin, fincanları da özenle o seçsin."
+    },
+    {
+     "label": "İş",
+     "text": "Klavyeni temizle, tuş aralarındaki kırıntıları üfle."
+    },
+    {
+     "label": "Enerji",
+     "text": "Lavanta keseleri hazırla, dolabının köşelerine yerleştir."
+    }
+   ],
+   "luckyColor": {
+    "name": "Keten",
+    "hex": "#D9CBB0"
+   },
+   "luckyNumber": 4
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "dateLabel": "6 Aralık 2026",
+ "coverDate": "6 Aralık 2026 · Pazar",
+ "signs": [
+  {
+   "sign": "terazi",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Şık bir brunch mekânı seç, cam kenarındaki masayı ayırt."
+    },
+    {
+     "label": "İş",
+     "text": "Uzlaşma gereken konuda iki tarafın cümlesini yan yana koy."
+    },
+    {
+     "label": "Enerji",
+     "text": "Müzeye uğra, en uzun baktığın tablonun adını not et."
+    }
+   ],
+   "luckyColor": {
+    "name": "Şeftali",
+    "hex": "#FFCBA4"
+   },
+   "luckyNumber": 2
+  },
+  {
+   "sign": "akrep",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Onun hiç anlatmadığı bir anısını merak edip usulca sor."
+    },
+    {
+     "label": "İş",
+     "text": "Yazışmalardaki belirsiz bir maddeyi netleştiren bir not hazırla."
+    },
+    {
+     "label": "Enerji",
+     "text": "Karanlık çökünce mum ışığında bir gerilim filmi izle."
+    }
+   ],
+   "luckyColor": {
+    "name": "Mürekkep moru",
+    "hex": "#3E1F47"
+   },
+   "luckyNumber": 11
+  },
+  {
+   "sign": "yay",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Kamp sandalyelerini balkona kurun, battaniyeyle yıldızlara bakın."
+    },
+    {
+     "label": "İş",
+     "text": "Bir meslek kitabının ilk bölümünü oku, aklına yatanı işaretle."
+    },
+    {
+     "label": "Enerji",
+     "text": "Doğa yürüyüşüne çık, patikada tanımadığın bir kuşu ara."
+    }
+   ],
+   "luckyColor": {
+    "name": "Menekşe",
+    "hex": "#8B5CF6"
+   },
+   "luckyNumber": 6
+  },
+  {
+   "sign": "oglak",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Ciddi yüzünü bir kenara bırak, ona çocukluk fotoğrafını göster."
+    },
+    {
+     "label": "İş",
+     "text": "Dört hafta kaldı; yıl sonu listesinden en yakın hedefi seç."
+    },
+    {
+     "label": "Enerji",
+     "text": "Ayakkabılarını boya, haftaya parlak adımlarla başla."
+    }
+   ],
+   "luckyColor": {
+    "name": "Kömür grisi",
+    "hex": "#36454F"
+   },
+   "luckyNumber": 8
+  },
+  {
+   "sign": "kova",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Robot sesiyle ona iltifat et, gülmeden bitirmeye çalış."
+    },
+    {
+     "label": "İş",
+     "text": "Sorunu tersten düşün, en çılgın çözümü de listeye yaz."
+    },
+    {
+     "label": "Enerji",
+     "text": "Elektronik müzik aç, mutfakta dans ederek bulaşığı yıka."
+    }
+   ],
+   "luckyColor": {
+    "name": "Çelik mavisi",
+    "hex": "#4682B4"
+   },
+   "luckyNumber": 1
+  },
+  {
+   "sign": "balik",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Buharlı cama kalp çiz, fark etmesini sessizce bekle."
+    },
+    {
+     "label": "İş",
+     "text": "Renkli kalemlerle haftanın planını çiz, her güne bir sembol koy."
+    },
+    {
+     "label": "Enerji",
+     "text": "Deniz kenarında dalgaları dinle, telefonu cebinde unut."
+    }
+   ],
+   "luckyColor": {
+    "name": "Deniz yeşili",
+    "hex": "#2E8B57"
+   },
+   "luckyNumber": 10
+  }
+ ]
+}
