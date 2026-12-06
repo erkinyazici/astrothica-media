@@ -1,0 +1,138 @@
+{
+ "dateLabel": "7 Aralık 2026",
+ "coverDate": "7 Aralık 2026 · Pazartesi",
+ "signs": [
+  {
+   "sign": "terazi",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Ona yeni parfümünü koklat, hangi notayı sevdiğini sor."
+    },
+    {
+     "label": "İş",
+     "text": "Sunum dosyandaki yazı tiplerini eşitle, renkleri dengele."
+    },
+    {
+     "label": "Enerji",
+     "text": "Kâğıttan bir yıldız katla, pencerenin önüne as."
+    }
+   ],
+   "luckyColor": {
+    "name": "Mercan pembesi",
+    "hex": "#F88379"
+   },
+   "luckyNumber": 5
+  },
+  {
+   "sign": "akrep",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Uzun bir sarılmayla karşıla, hiçbir şey sormadan bekle."
+    },
+    {
+     "label": "İş",
+     "text": "Formülleri tek tek sına, tablodaki gizli hatayı ortaya çıkar."
+    },
+    {
+     "label": "Enerji",
+     "text": "Mum ışığında yirmi dakika kitap oku, telefonu başka odaya koy."
+    }
+   ],
+   "luckyColor": {
+    "name": "Gece moru",
+    "hex": "#3B1F4A"
+   },
+   "luckyNumber": 12
+  },
+  {
+   "sign": "yay",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Planlamadan çıkın, ilk gördüğünüz kafede oturup sohbet edin."
+    },
+    {
+     "label": "İş",
+     "text": "Başka bir şehirdeki meslektaşınla görüntülü kahve molası ver."
+    },
+    {
+     "label": "Enerji",
+     "text": "Tırmanma salonunda deneme seansı ayarla, ilk duvarı bitir."
+    }
+   ],
+   "luckyColor": {
+    "name": "Safir",
+    "hex": "#0F52BA"
+   },
+   "luckyNumber": 7
+  },
+  {
+   "sign": "oglak",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Haftalık programınıza ortak bir akşam yazın, iptal etmeyin."
+    },
+    {
+     "label": "İş",
+     "text": "Bitmesi gereken üç işi kâğıda yaz, birini öğlene kadar kapat."
+    },
+    {
+     "label": "Enerji",
+     "text": "Boynunu yavaşça sağa sola çevir, her yönde beş saniye bekle."
+    }
+   ],
+   "luckyColor": {
+    "name": "Duman grisi",
+    "hex": "#738276"
+   },
+   "luckyNumber": 1
+  },
+  {
+   "sign": "kova",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Birlikte yeni bir masa oyunu öğrenin, kuralları sen anlat."
+    },
+    {
+     "label": "İş",
+     "text": "Kısayol tuşlarından beşini ezberle, işini hızlandır."
+    },
+    {
+     "label": "Enerji",
+     "text": "Farklı bir müzik türünden üç parça keşfet, listene ekle."
+    }
+   ],
+   "luckyColor": {
+    "name": "Petrol mavisi",
+    "hex": "#1F6F78"
+   },
+   "luckyNumber": 8
+  },
+  {
+   "sign": "balik",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Cebine elle yazılmış küçük bir not sıkıştır, sonra unut."
+    },
+    {
+     "label": "İş",
+     "text": "Aklına gelen fikirleri sesli not al, akşam birini seç."
+    },
+    {
+     "label": "Enerji",
+     "text": "Dalga sesi eşliğinde on derin nefes al, gözlerini kapat."
+    }
+   ],
+   "luckyColor": {
+    "name": "Deniz köpüğü",
+    "hex": "#93E9BE"
+   },
+   "luckyNumber": 4
+  }
+ ]
+}

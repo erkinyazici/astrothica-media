@@ -1,0 +1,138 @@
+{
+ "dateLabel": "7 Aralık 2026",
+ "coverDate": "7 Aralık 2026 · Pazartesi",
+ "signs": [
+  {
+   "sign": "koc",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Dart tahtası başında yarışın, her isabette ona bir iltifat et."
+    },
+    {
+     "label": "İş",
+     "text": "İlk e-postayı sen gönder, konuyu tek cümleyle netleştir."
+    },
+    {
+     "label": "Enerji",
+     "text": "Asansörü bırak, ofise merdivenden çıkıp nabzını hisset."
+    }
+   ],
+   "luckyColor": {
+    "name": "Kızılcık",
+    "hex": "#A4161A"
+   },
+   "luckyNumber": 9
+  },
+  {
+   "sign": "boga",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Yanına gelirken sıcak simit getir, çayı o demlesin."
+    },
+    {
+     "label": "İş",
+     "text": "Cüzdanındaki fişleri ayıkla, harcamaları deftere geçir."
+    },
+    {
+     "label": "Enerji",
+     "text": "Tenis topunu sırtınla duvar arasında gezdir, düğümleri çöz."
+    }
+   ],
+   "luckyColor": {
+    "name": "Yeşim",
+    "hex": "#00A86B"
+   },
+   "luckyNumber": 2
+  },
+  {
+   "sign": "ikizler",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "İpuçlarıyla bir akşam planı kur, gerisini o tahmin etsin."
+    },
+    {
+     "label": "İş",
+     "text": "E-posta zincirini uzatma, tek bir telefonla konuyu bağla."
+    },
+    {
+     "label": "Enerji",
+     "text": "Tekerleme yarışı yap, en zorunu üç kez hatasız söyle."
+    }
+   ],
+   "luckyColor": {
+    "name": "Vanilya",
+    "hex": "#F3E5AB"
+   },
+   "luckyNumber": 11
+  },
+  {
+   "sign": "yengec",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Onun sevdiği çorbayı pişir, tencereyi masaya kapağıyla getir."
+    },
+    {
+     "label": "İş",
+     "text": "Yeni haftanın ilk saatinde ekiptekilere hâl hatır sor."
+    },
+    {
+     "label": "Enerji",
+     "text": "Kış için kuru üzüm ve ceviz karışımı hazırla, kavanoza doldur."
+    }
+   ],
+   "luckyColor": {
+    "name": "Porselen",
+    "hex": "#F2EFE9"
+   },
+   "luckyNumber": 6
+  },
+  {
+   "sign": "aslan",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Kombinini ona seçtir, akşam yemeğe birlikte şık çıkın."
+    },
+    {
+     "label": "İş",
+     "text": "Cesur bir başlık seç, sunumun ilk sayfası akılda kalsın."
+    },
+    {
+     "label": "Enerji",
+     "text": "Aynanın karşısında üç dakika gülümse, sonra güne çık."
+    }
+   ],
+   "luckyColor": {
+    "name": "Altın",
+    "hex": "#D4AF37"
+   },
+   "luckyNumber": 10
+  },
+  {
+   "sign": "basak",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Arabasının torpidosuna mendil, şarj kablosu ve bir şekerleme bırak."
+    },
+    {
+     "label": "İş",
+     "text": "Ekran kaydıyla kısa bir anlatım çek, aynı soruyu bir daha cevaplama."
+    },
+    {
+     "label": "Enerji",
+     "text": "Saatlik su hatırlatıcısı kur, akşama kadar sekiz bardağı tamamla."
+    }
+   ],
+   "luckyColor": {
+    "name": "Kum beji",
+    "hex": "#D8C3A5"
+   },
+   "luckyNumber": 3
+  }
+ ]
+}
