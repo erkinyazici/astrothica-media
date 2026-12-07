@@ -1,0 +1,138 @@
+{
+ "dateLabel": "8 Aralık 2026",
+ "coverDate": "8 Aralık 2026 · Salı",
+ "signs": [
+  {
+   "sign": "koc",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Bowling salonunda takım olun, her devirişte birbirinize çak."
+    },
+    {
+     "label": "İş",
+     "text": "Masandaki en sıkıcı işi saat onda bitir, kalanı oyun gibi gelsin."
+    },
+    {
+     "label": "Enerji",
+     "text": "Şınav sayısını dünden bir fazla yap, sonucu buzdolabına as."
+    }
+   ],
+   "luckyColor": {
+    "name": "Lav kırmızısı",
+    "hex": "#CF1020"
+   },
+   "luckyNumber": 4
+  },
+  {
+   "sign": "boga",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Üşüyen ellerine kese kâğıdında közde pişmiş kestane tutuştur."
+    },
+    {
+     "label": "İş",
+     "text": "Kumbarandaki bozuklukları say, bankaya yatıracağın günü belirle."
+    },
+    {
+     "label": "Enerji",
+     "text": "Yatağına sıcak su torbası koy, ninni gibi bir albüm aç."
+    }
+   ],
+   "luckyColor": {
+    "name": "Zeytin yeşili",
+    "hex": "#708238"
+   },
+   "luckyNumber": 7
+  },
+  {
+   "sign": "ikizler",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Bulmacanın boş kalan kelimelerini birlikte çözün, ipucu yasak."
+    },
+    {
+     "label": "İş",
+     "text": "Sekmelerin yarısını kapat, kalan üç işe sırayla odaklan."
+    },
+    {
+     "label": "Enerji",
+     "text": "Otobüste karşına çıkan ilk tabelayı bir hikâyeye çevir, not et."
+    }
+   ],
+   "luckyColor": {
+    "name": "Mısır sarısı",
+    "hex": "#FBEC5D"
+   },
+   "luckyNumber": 3
+  },
+  {
+   "sign": "yengec",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Eski fotoğraf albümünü çıkar, ilk tanıştığınız günü anlat."
+    },
+    {
+     "label": "İş",
+     "text": "Ekipteki yeni kişiye öğle arası çay ısmarla, yolunu göster."
+    },
+    {
+     "label": "Enerji",
+     "text": "Pijamanı kalorifere as, yatmadan önce sıcacık giy."
+    }
+   ],
+   "luckyColor": {
+    "name": "Fildişi",
+    "hex": "#FFFFF0"
+   },
+   "luckyNumber": 12
+  },
+  {
+   "sign": "aslan",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Fotoğrafını çekerken poz verdirme, en doğal hâlini yakala."
+    },
+    {
+     "label": "İş",
+     "text": "Başardığın işi ekibe kısa bir ekran görüntüsüyle göster."
+    },
+    {
+     "label": "Enerji",
+     "text": "Sevdiğin parçayı aç, mutfakta tek kişilik dans partisi yap."
+    }
+   ],
+   "luckyColor": {
+    "name": "Bal sarısı",
+    "hex": "#E8A33D"
+   },
+   "luckyNumber": 1
+  },
+  {
+   "sign": "basak",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Sevdiği dergiyi büfeden al, beğeneceği sayfanın köşesini kıvır."
+    },
+    {
+     "label": "İş",
+     "text": "E-posta kutunda okunmamış bültenlerin aboneliğini tek tek kaldır."
+    },
+    {
+     "label": "Enerji",
+     "text": "Lavabonun altını boşalt, son kullanma tarihi geçenleri ayır."
+    }
+   ],
+   "luckyColor": {
+    "name": "Adaçayı yeşili",
+    "hex": "#9CAF88"
+   },
+   "luckyNumber": 8
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "dateLabel": "8 Aralık 2026",
+ "coverDate": "8 Aralık 2026 · Salı",
+ "signs": [
+  {
+   "sign": "terazi",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Vitrin gezerken ona yakışacak bir atkı seç, rengini o onaylasın."
+    },
+    {
+     "label": "İş",
+     "text": "Toplantıda iki fikri birleştiren üçüncü yolu öner."
+    },
+    {
+     "label": "Enerji",
+     "text": "Odanın bir köşesini yeniden düzenle, bir bitkiyi ışığa taşı."
+    }
+   ],
+   "luckyColor": {
+    "name": "Lila",
+    "hex": "#C8A2C8"
+   },
+   "luckyNumber": 9
+  },
+  {
+   "sign": "akrep",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Aranızdaki eski bir şakayı hatırlat, sadece ikiniz gülün."
+    },
+    {
+     "label": "İş",
+     "text": "Kaybolan bir faturanın izini sür, kayıtları tek tek eşleştir."
+    },
+    {
+     "label": "Enerji",
+     "text": "Dedektif dizisinin bir bölümünü aç, katili ondan önce bul."
+    }
+   ],
+   "luckyColor": {
+    "name": "Bordo",
+    "hex": "#800020"
+   },
+   "luckyNumber": 6
+  },
+  {
+   "sign": "yay",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Etiyopya ya da Peru mutfağından tarif seçin, birlikte pişirin."
+    },
+    {
+     "label": "İş",
+     "text": "Mesleğinle ilgisi olmayan bir konferans videosu izle, not çıkar."
+    },
+    {
+     "label": "Enerji",
+     "text": "Tanımadığın bir sokağa sap, yürüyüşü on dakika uzat."
+    }
+   ],
+   "luckyColor": {
+    "name": "Çivit mavisi",
+    "hex": "#3B4BA0"
+   },
+   "luckyNumber": 11
+  },
+  {
+   "sign": "oglak",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Takviminde ona boş bir akşam ayır, adını kalın harfle yaz."
+    },
+    {
+     "label": "İş",
+     "text": "Faturaları ay bitmeden dosyala, ocakta aramakla uğraşma."
+    },
+    {
+     "label": "Enerji",
+     "text": "Bileklerini yavaşça daire çizerek çevir, klavyeye mola ver."
+    }
+   ],
+   "luckyColor": {
+    "name": "Kestane",
+    "hex": "#6F3B23"
+   },
+   "luckyNumber": 2
+  },
+  {
+   "sign": "kova",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Balkonda battaniyeye sarılın, telefondan takımyıldız bulun."
+    },
+    {
+     "label": "İş",
+     "text": "Herkesin görmezden geldiği küçük sorunu çözüp sessizce kapat."
+    },
+    {
+     "label": "Enerji",
+     "text": "Origami kuşu katlamayı öğren, ilki eğri olsa da sakla."
+    }
+   ],
+   "luckyColor": {
+    "name": "Gök mavisi",
+    "hex": "#87CEEB"
+   },
+   "luckyNumber": 5
+  },
+  {
+   "sign": "balik",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Replikleri ezbere bildiğiniz filmi açın, sesi kısıp siz konuşun."
+    },
+    {
+     "label": "İş",
+     "text": "Çalışırken arka planda piyano çalsın, işleri suya akar gibi bitir."
+    },
+    {
+     "label": "Enerji",
+     "text": "Lavanta yağını bileklerine sür, yatmadan önce yavaşça kokla."
+    }
+   ],
+   "luckyColor": {
+    "name": "Akuamarin",
+    "hex": "#7FFFD4"
+   },
+   "luckyNumber": 10
+  }
+ ]
+}
