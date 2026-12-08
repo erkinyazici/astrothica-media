@@ -1,0 +1,138 @@
+{
+ "dateLabel": "9 Aralık 2026",
+ "coverDate": "9 Aralık 2026 · Çarşamba",
+ "signs": [
+  {
+   "sign": "koc",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Kar topu savaşı teklif et, ilk atışı ona bırak."
+    },
+    {
+     "label": "İş",
+     "text": "Masanın üstüne kum saati koy, her tur bitince bir işi kapat."
+    },
+    {
+     "label": "Enerji",
+     "text": "Balkonda yirmi kez zıpla, yanakların soğuktan kızarsın."
+    }
+   ],
+   "luckyColor": {
+    "name": "Ateş kırmızısı",
+    "hex": "#CE2029"
+   },
+   "luckyNumber": 11
+  },
+  {
+   "sign": "boga",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Manavdan en kokulu ayvayı seç, akşam tatlısını birlikte yapın."
+    },
+    {
+     "label": "İş",
+     "text": "Eski telefonunu ikinci el sitesine koy, fiyatı acele etmeden belirle."
+    },
+    {
+     "label": "Enerji",
+     "text": "Ekmeğin üstüne tereyağı ve bal sür, kahvaltıyı acele etmeden ye."
+    }
+   ],
+   "luckyColor": {
+    "name": "Fıstık yeşili",
+    "hex": "#93C572"
+   },
+   "luckyNumber": 3
+  },
+  {
+   "sign": "ikizler",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Birbirinize sadece emojiyle bir film anlatın, bilen kazansın."
+    },
+    {
+     "label": "İş",
+     "text": "Telefonundaki sesli notları dinle, işe yarayanı takvime taşı."
+    },
+    {
+     "label": "Enerji",
+     "text": "Hiç bilmediğin bir kelimenin kökenini araştır, sofrada anlat."
+    }
+   ],
+   "luckyColor": {
+    "name": "Hardal sarısı",
+    "hex": "#E1AD01"
+   },
+   "luckyNumber": 8
+  },
+  {
+   "sign": "yengec",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Mutfakta onun çocukluk yemeğini dene, tarifi annesine sor."
+    },
+    {
+     "label": "İş",
+     "text": "İş arkadaşının doğum gününü not et, küçük bir kart hazırla."
+    },
+    {
+     "label": "Enerji",
+     "text": "Pencere pervazına serçeler için bir avuç tohum bırak, izle."
+    }
+   ],
+   "luckyColor": {
+    "name": "Kar beyazı",
+    "hex": "#FFFAFA"
+   },
+   "luckyNumber": 4
+  },
+  {
+   "sign": "aslan",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Vesikalık kabinine birlikte girin, dört pozun hepsinde gülün."
+    },
+    {
+     "label": "İş",
+     "text": "Sunumunu bir kez aynanın karşısında prova et, sesini yükselt."
+    },
+    {
+     "label": "Enerji",
+     "text": "Davul dersi videosu aç, tencereleri baget gibi kullan."
+    }
+   ],
+   "luckyColor": {
+    "name": "Portakal",
+    "hex": "#FF8C1A"
+   },
+   "luckyNumber": 9
+  },
+  {
+   "sign": "basak",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Onun kahvesini nasıl içtiğini not al, ertesi sabah tam öyle yap."
+    },
+    {
+     "label": "İş",
+     "text": "Masandaki kabloları cırt bantla topla, prizleri etiketle."
+    },
+    {
+     "label": "Enerji",
+     "text": "Dolabındaki çorapları eşle, teki kayıp olanları bir kutuya at."
+    }
+   ],
+   "luckyColor": {
+    "name": "Haki",
+    "hex": "#8F8752"
+   },
+   "luckyNumber": 12
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "dateLabel": "9 Aralık 2026",
+ "coverDate": "9 Aralık 2026 · Çarşamba",
+ "signs": [
+  {
+   "sign": "terazi",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Birlikte bir resim sergisine gidin, en sevdiğiniz eseri seçin."
+    },
+    {
+     "label": "İş",
+     "text": "Müşteriye gidecek metni sesli oku, sert duran kelimeyi yumuşat."
+    },
+    {
+     "label": "Enerji",
+     "text": "Gardırobundan yeni bir renk ikilisi dene, aynada kendine gülümse."
+    }
+   ],
+   "luckyColor": {
+    "name": "Şakayık pembesi",
+    "hex": "#E8A0BF"
+   },
+   "luckyNumber": 6
+  },
+  {
+   "sign": "akrep",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Telefonları sessize alın, gecenin bir saatini yalnız size ayırın."
+    },
+    {
+     "label": "İş",
+     "text": "Arşivde unutulmuş eski bir projeyi kazı, işe yarayan parçayı çıkar."
+    },
+    {
+     "label": "Enerji",
+     "text": "Gece yürüyüşüne çık, sokak lambalarını sayarak eve dön."
+    }
+   ],
+   "luckyColor": {
+    "name": "Patlıcan moru",
+    "hex": "#614051"
+   },
+   "luckyNumber": 2
+  },
+  {
+   "sign": "yay",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Yeniay gecesi birlikte gelecek yaz için bir rota çizin."
+    },
+    {
+     "label": "İş",
+     "text": "Farklı sektörden bir tanıdığına işini nasıl yaptığını sor."
+    },
+    {
+     "label": "Enerji",
+     "text": "Sırt çantana termos koy, şehrin en yüksek tepesine çık."
+    }
+   ],
+   "luckyColor": {
+    "name": "Lacivert",
+    "hex": "#1B2A5C"
+   },
+   "luckyNumber": 7
+  },
+  {
+   "sign": "oglak",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Onu işten aldığın akşam yol boyu sadece güzel şeyler konuş."
+    },
+    {
+     "label": "İş",
+     "text": "Gelecek yılın duvar takvimini al, önemli tarihleri şimdiden işle."
+    },
+    {
+     "label": "Enerji",
+     "text": "Tırnaklarını kes, ellerine kalın bir kat krem sür."
+    }
+   ],
+   "luckyColor": {
+    "name": "Grafit",
+    "hex": "#4B4E53"
+   },
+   "luckyNumber": 5
+  },
+  {
+   "sign": "kova",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Podcast listendeki en tuhaf bölümü ona gönder, akşam tartışın."
+    },
+    {
+     "label": "İş",
+     "text": "Basit bir anket formu hazırla, ekibin fikrini isimsiz topla."
+    },
+    {
+     "label": "Enerji",
+     "text": "Tersten yürümeyi dene, koridorda on adım geri geri git."
+    }
+   ],
+   "luckyColor": {
+    "name": "Turkuaz",
+    "hex": "#30D5C8"
+   },
+   "luckyNumber": 10
+  },
+  {
+   "sign": "balik",
+   "items": [
+    {
+     "label": "Aşk",
+     "text": "Buğulu cama onun adının baş harfini çiz, fotoğrafını gönder."
+    },
+    {
+     "label": "İş",
+     "text": "Hayal ettiğin projeyi bir kâğıda çiz, kimseye göstermeden sakla."
+    },
+    {
+     "label": "Enerji",
+     "text": "Kulağına bir deniz kabuğu tut, uğultuyu dinlerken omuzlarını bırak."
+    }
+   ],
+   "luckyColor": {
+    "name": "Buz mavisi",
+    "hex": "#A5D8E6"
+   },
+   "luckyNumber": 1
+  }
+ ]
+}
