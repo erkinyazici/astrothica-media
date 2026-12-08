@@ -561,3 +561,70 @@ export const StoryClosing: React.FC = () => (
 		<SiteFooter bottom={270} />
 	</AbsoluteFill>
 );
+
+// ---------------- UZUN GENEL YORUM (Aralık 2026) ----------------
+export type LongSignProps = {
+	sign: string;
+	dateLabel: string;
+	text: string;
+	luckyColor: {name: string; hex: string};
+	luckyNumber: number;
+};
+
+const LuckyRow: React.FC<{luckyColor: {name: string; hex: string}; luckyNumber: number}> = ({luckyColor, luckyNumber}) => (
+	<div style={{display: 'flex', gap: 24, marginTop: 24}}>
+		<Chip label="Şanslı renk" grow={1.55}>
+			<span style={{width: 34, height: 34, borderRadius: 17, background: luckyColor.hex, border: `2px solid ${GOLD}`, flexShrink: 0}} />
+			<span style={{fontFamily: FONT.serif, fontStyle: 'italic', fontWeight: 500, fontSize: 44, lineHeight: 1, paddingBottom: 6}}>{luckyColor.name}</span>
+		</Chip>
+		<Chip label="Şanslı sayı">
+			<span style={{fontFamily: FONT.serif, fontStyle: 'italic', fontWeight: 500, fontSize: 50, lineHeight: 1, paddingBottom: 6, fontVariantNumeric: 'lining-nums', fontFeatureSettings: '"lnum" 1'}}>{luckyNumber}</span>
+		</Chip>
+	</div>
+);
+
+export const SignLong: React.FC<LongSignProps> = ({sign, dateLabel, text, luckyColor, luckyNumber}) => {
+	const m = signMeta(sign);
+	return (
+		<AbsoluteFill style={{color: CREAM, fontFamily: FONT.sans}}>
+			<Background glowY={260} seed={`sl${sign}`} />
+			<StaticConstellation sign={sign} size={600} opacity={0.3} style={{left: 480, top: -40}} />
+			<div style={{position: 'absolute', top: 92, left: 90, fontSize: 24, letterSpacing: '0.3em', color: GOLD}}>{upper(dateLabel)}</div>
+			<GoldText size={116} style={{position: 'absolute', top: 142, left: 84}}>{upper(m.name)}</GoldText>
+			<div style={{position: 'absolute', top: 278, left: 90, fontSize: 27, color: MUTED, letterSpacing: '0.04em'}}>{m.dates} · {m.element}</div>
+			<div style={{position: 'absolute', top: 335, bottom: 96, left: 70, right: 70, display: 'flex', flexDirection: 'column', justifyContent: 'center'}}>
+				<div style={{padding: '38px 46px 42px', borderRadius: 28, background: CARD_BG, border: CARD_BORDER}}>
+					<div style={{display: 'flex', alignItems: 'center', gap: 16, fontFamily: FONT.display, fontWeight: 600, fontSize: 27, letterSpacing: '0.22em', color: GOLD}}>
+						<Sparkle size={16} />GÜNÜN YORUMU
+					</div>
+					<div style={{marginTop: 18, fontFamily: FONT.serif, fontStyle: 'italic', fontWeight: 500, fontSize: 40, lineHeight: 1.28}}>{text}</div>
+				</div>
+				<LuckyRow luckyColor={luckyColor} luckyNumber={luckyNumber} />
+			</div>
+			<SiteFooter />
+		</AbsoluteFill>
+	);
+};
+
+export const StoryLong: React.FC<LongSignProps> = ({sign, dateLabel, text, luckyColor, luckyNumber}) => {
+	const m = signMeta(sign);
+	return (
+		<AbsoluteFill style={{color: CREAM, fontFamily: FONT.sans}}>
+			<Background glowY={480} seed={`stl${sign}`} height={SH} />
+			<StaticConstellation sign={sign} size={700} opacity={0.3} style={{left: 420, top: 170}} />
+			<div style={{position: 'absolute', top: 280, left: 90, fontSize: 26, lineHeight: 1, letterSpacing: '0.3em', color: GOLD}}>GÜNLÜK BURÇ · {upper(dateLabel)}</div>
+			<GoldText size={136} style={{position: 'absolute', top: 330, left: 82}}>{upper(m.name)}</GoldText>
+			<div style={{position: 'absolute', top: 492, left: 90, fontSize: 30, lineHeight: 1, color: MUTED, letterSpacing: '0.04em'}}>{m.dates} · {m.element}</div>
+			<div style={{position: 'absolute', top: 560, bottom: 320, left: 70, right: 70, display: 'flex', flexDirection: 'column', justifyContent: 'center'}}>
+				<div style={{padding: '42px 50px 48px', borderRadius: 30, background: CARD_BG, border: CARD_BORDER}}>
+					<div style={{display: 'flex', alignItems: 'center', gap: 16, fontFamily: FONT.display, fontWeight: 600, fontSize: 30, letterSpacing: '0.22em', color: GOLD}}>
+						<Sparkle size={18} />GÜNÜN YORUMU
+					</div>
+					<div style={{marginTop: 20, fontFamily: FONT.serif, fontStyle: 'italic', fontWeight: 500, fontSize: 47, lineHeight: 1.28}}>{text}</div>
+				</div>
+				<LuckyRow luckyColor={luckyColor} luckyNumber={luckyNumber} />
+			</div>
+			<SiteFooter bottom={270} />
+		</AbsoluteFill>
+	);
+};

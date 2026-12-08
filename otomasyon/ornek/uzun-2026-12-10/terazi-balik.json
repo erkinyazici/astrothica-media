@@ -1,0 +1,60 @@
+{
+ "dateLabel": "10 Aralık 2026",
+ "coverDate": "10 Aralık 2026 · Perşembe",
+ "signs": [
+  {
+   "sign": "terazi",
+   "text": "Bugün konuşmalar, mesajlar ve kısa yollar gününün büyük kısmını kaplıyor. Kafanda tarttığın bir konuyu yazıya dökmek kararını kolaylaştırır. Kardeşin ya da yakın bir arkadaşınla yapacağın sohbet beklemediğin bir bakış açısı getirebilir. İşte herkesi memnun etmeye çalışırken kendi fikrini sulandırma; nazik ama net olmak bugün sana çok yakışıyor. Akşam kısa bir yürüyüş zihnini tazeler.",
+   "luckyColor": {
+    "name": "Gül pembesi",
+    "hex": "#E7A1B0"
+   },
+   "luckyNumber": 7
+  },
+  {
+   "sign": "akrep",
+   "text": "Değer verdiğin şeyler üzerine düşünmek için iyi bir gün. Zamanını, emeğini ve paranı nereye harcadığına bir göz at; küçük sızıntıları kapatmak sana kontrol duygusunu geri verir. Aşkta yoğun duygular yerine sakin bir güven arıyorsun, bunu dile getirmekten çekinme. İşte haklı olduğunu bildiğin bir konuda acele etme, doğru anı bekle. Akşam kendine küçük ama gerçekten sevdiğin bir şey ısmarla.",
+   "luckyColor": {
+    "name": "Kan kırmızısı",
+    "hex": "#8A0303"
+   },
+   "luckyNumber": 3
+  },
+  {
+   "sign": "yay",
+   "text": "Doğum günü sezonundasın ve dün burcunda gerçekleşen yeniay sana yeni bir sayfa açma hissi veriyor. Kendinle ilgili bir niyet belirlemek için güzel bir gün; büyük sözler yerine önümüzdeki birkaç haftada atabileceğin somut bir adım seç. Enerjin ve neşen çevrendekilere kolayca geçiyor. Yalnız söz verirken takvimine bak, her davete evet demek seni yorabilir. Akşam yeni bir şey öğrenmeye zaman ayır.",
+   "luckyColor": {
+    "name": "Mor",
+    "hex": "#6A0DAD"
+   },
+   "luckyNumber": 12
+  },
+  {
+   "sign": "oglak",
+   "text": "Yıl sonuna doğru yorgunluğun birikmiş olabilir; bugün sahnenin önünden çok arkasında olmak sana iyi gelir. Kimsenin görmediği ama önemli işleri toparlamak, eski dosyaları kapatmak, yarım kalanları bitirmek için uygun bir gün. Aşkta sessiz bir yakınlık arıyorsun; büyük jestler yerine birlikte geçirilen sakin bir akşam yeter. Gelecek yılın planlarını kurarken dinlenmeye de yer aç.",
+   "luckyColor": {
+    "name": "Füme",
+    "hex": "#5A5A5A"
+   },
+   "luckyNumber": 8
+  },
+  {
+   "sign": "kova",
+   "text": "Arkadaşların ve çevren bugün gündeminde. Bir grup sohbetinde ortaya attığın fikir beklediğinden fazla ilgi görebilir. Uzun vadeli bir hayalin varsa onu biriyle paylaşmak, ona gerçeklik kazandırmanın ilk adımı olur. İşte ekip çalışması tek başına çalışmaktan daha verimli geçer, yardım istemekten çekinme. Aşkta arkadaşlıkla başlayan bağlar öne çıkıyor. Akşam uzun süredir görmediğin biriyle buluş.",
+   "luckyColor": {
+    "name": "Okyanus mavisi",
+    "hex": "#0077BE"
+   },
+   "luckyNumber": 5
+  },
+  {
+   "sign": "balik",
+   "text": "Kariyerin ve hedeflerin bugün ön planda. Bir süredir içinden geçirdiğin bir iş fikrini ya da talebini dile getirmek için cesaretin artabilir; hazırlığını yapıp konuşursan sesin daha kolay duyulur. Sorumluluk sahibi biriyle yapacağın kısa bir görüşme yön bulmana yardım eder. Duygusal olarak hassas hissedersen sınırlarını korumayı unutma. Akşam müziğe ya da iyi bir filme sığınmak sana iyi gelir.",
+   "luckyColor": {
+    "name": "Leylak",
+    "hex": "#B57EDC"
+   },
+   "luckyNumber": 10
+  }
+ ]
+}

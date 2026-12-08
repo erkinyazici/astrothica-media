@@ -5,7 +5,7 @@ import {RetroReel, REEL2_DURATION} from './reels/RetroReel';
 import {RetroCover} from './reels/RetroCover';
 import {DogumSaatiReel, REEL3_DURATION} from './reels/DogumSaatiReel';
 import {DogumSaatiCover} from './reels/DogumSaatiCover';
-import {Closing, Cover, SignSlide, StoryClosing, StorySign} from './carousel/Slides';
+import {Closing, Cover, SignLong, SignSlide, StoryClosing, StoryLong, StorySign} from './carousel/Slides';
 import {DailyHoroscope, HoroscopeProps} from './DailyHoroscope';
 
 const defaultProps: HoroscopeProps = {
@@ -33,6 +33,10 @@ export const Root: React.FC = () => (
 		defaultProps={{variant: 'A', sign: 'akrep', dateLabel: '6 Kasım 2026', items: defaultProps.items, luckyColor: defaultProps.luckyColor, luckyNumber: defaultProps.luckyNumber}} />
 	<Still id="StorySign" component={StorySign} width={W} height={1920}
 		defaultProps={{variant: 'A', sign: 'akrep', dateLabel: '7 Kasım', items: defaultProps.items, luckyColor: defaultProps.luckyColor, luckyNumber: defaultProps.luckyNumber}} />
+	<Still id="SignLong" component={SignLong} width={W} height={H}
+		defaultProps={{sign: 'akrep', dateLabel: '10 Aralık 2026', text: 'Örnek metin.', luckyColor: defaultProps.luckyColor, luckyNumber: 8}} />
+	<Still id="StoryLong" component={StoryLong} width={W} height={1920}
+		defaultProps={{sign: 'akrep', dateLabel: '10 Aralık', text: 'Örnek metin.', luckyColor: defaultProps.luckyColor, luckyNumber: 8}} />
 	<Still id="StoryClosing" component={StoryClosing} width={W} height={1920} defaultProps={{}} />
 	<Still id="Closing" component={Closing} width={W} height={H} defaultProps={{variant: 'A'}} />
 	<Still id="RetroCover" component={RetroCover} width={1080} height={1920} defaultProps={{variant: 'A' as const}} />

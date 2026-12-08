@@ -1,0 +1,60 @@
+{
+ "dateLabel": "10 Aralık 2026",
+ "coverDate": "10 Aralık 2026 · Perşembe",
+ "signs": [
+  {
+   "sign": "koc",
+   "text": "Dünkü yeniayın ardından içinde yeni bir şeye başlama isteği kıpırdanıyor, ama bugün hızdan çok yön önemli. Sabah aklına gelen fikri hemen herkese anlatmak yerine bir kenara not et, öğleden sonra yeniden bak. İş yerinde sabırsızlığın karşındakini aceleye getirebilir; tek bir cümleyi yumuşatman günün havasını değiştirir. Akşam bedenin hareket istiyor, kısa bir yürüyüş bile kafandaki gürültüyü azaltır.",
+   "luckyColor": {
+    "name": "Karmen kırmızısı",
+    "hex": "#D7263D"
+   },
+   "luckyNumber": 6
+  },
+  {
+   "sign": "boga",
+   "text": "Bugün hesabını kitabını sevdiğin bir gün. Yıl sonu yaklaşırken neyin gerçekten gerekli olduğunu ayırmak sana iyi gelir: listeler, küçük düzenlemeler, ertelediğin bir ödeme. İlişkilerde sözden çok davranışa bakıyorsun; birinin sessizce yaptığı küçük bir jest gözünden kaçmasın. Öğleden sonra bir yorgunluk çökebilir, kendine sıcak bir mola ver. Akşam sade bir sofra ve erken bir uyku tam sana göre.",
+   "luckyColor": {
+    "name": "Nane yeşili",
+    "hex": "#98D7B6"
+   },
+   "luckyNumber": 4
+  },
+  {
+   "sign": "ikizler",
+   "text": "Güneş karşı burcun Yay'da ilerlerken ilişkiler gündeminin tam ortasında. Bugün biriyle yapacağın bir konuşma, birkaç gündür kafanda dönen bir soruya cevap olabilir; yeter ki sözünü kesmeden dinle. İşte aynı anda üç şeye yetişmeye çalışma, birini bitirmeden diğerine geçmemek bugünün en büyük kazancı. Akşam bir arkadaşının mesajı seni güldürebilir, cevabı uzatmaktan çekinme.",
+   "luckyColor": {
+    "name": "Altın sarısı",
+    "hex": "#FFC72C"
+   },
+   "luckyNumber": 9
+  },
+  {
+   "sign": "yengec",
+   "text": "Günlük düzenin bugün biraz daha dikkat istiyor. Yemek saatlerin, uykun, masandaki dağınıklık; hepsi ruh halini sandığından fazla etkiliyor. İş yerinde birine yardım etmek isteyeceksin, ama kendi işini geri plana atma. Aileden biriyle uzun zamandır ertelenen bir telefon konuşması gönlünü rahatlatabilir. Akşam içine kapanmak istersen bunu suçluluk duymadan yaşa; dinlenmek de bir iş.",
+   "luckyColor": {
+    "name": "Süt beyazı",
+    "hex": "#FAF7EE"
+   },
+   "luckyNumber": 2
+  },
+  {
+   "sign": "aslan",
+   "text": "Bugün içindeki çocuk biraz daha sesli. Yaratıcı bir işe, bir hobiye ya da sadece eğlenmeye ayırdığın zaman sana beklediğinden fazla enerji verebilir. Aşkta oyuncu bir hava var: bekârsan bir sohbetin tonu değişebilir, ilişkin varsa rutinin dışında küçük bir plan iyi gelir. İşte alkış beklemeden işini yap, emeğin zaten ortada. Akşam sevdiğin müziği aç ve sahneyi biraz kendine ayır.",
+   "luckyColor": {
+    "name": "Kayısı",
+    "hex": "#F4A259"
+   },
+   "luckyNumber": 1
+  },
+  {
+   "sign": "basak",
+   "text": "Ev ve aile konuları bugün öne çıkıyor. Evde bir köşeyi düzenlemek, eskiyen bir eşyayı değiştirmek ya da ailenle bir planı netleştirmek içini rahatlatır. İşte her ayrıntıyı tek başına kontrol etmeye çalışma; birine güvenip bir görevi bırakmak sana nefes aldırır. İçindeki eleştirel ses yükselirse dur ve bugün neyi iyi yaptığını say. Akşam sıcak bir içecek ve sessiz bir saat en iyi ödülün.",
+   "luckyColor": {
+    "name": "Kahve",
+    "hex": "#6F4E37"
+   },
+   "luckyNumber": 11
+  }
+ ]
+}
