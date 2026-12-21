@@ -5,9 +5,7 @@ GUN=$1; O=$(cd "$(dirname "$0")/.." && pwd); R=$(dirname "$O"); M=$O/metinler/$G
 cd "$O/sablon"
 [ -d node_modules ] || npm ci --no-audit --no-fund --loglevel=error
 rm -rf "$R/$GUN/koc-basak" "$R/$GUN/terazi-balik" "$R/$GUN/hikaye"
-python3 render_post.py "$M/koc-basak.json" 0 "$R/$GUN/koc-basak"
-python3 render_post.py "$M/terazi-balik.json" 1 "$R/$GUN/terazi-balik"
-python3 render_story.py "$M/koc-basak.json" "$M/terazi-balik.json" "$R/$GUN/hikaye"
+python3 render_uzun.py "$M" "$R/$GUN"   # uzun genel yorum formatı (SignLong / StoryLong)
 python3 - "$R/$GUN" <<'PY'
 import sys,glob
 from PIL import Image

@@ -1,0 +1,60 @@
+{
+ "dateLabel": "22 Aralık 2026",
+ "coverDate": "22 Aralık 2026 · Salı",
+ "signs": [
+  {
+   "sign": "koc",
+   "text": "İş hayatın ve sorumlulukların önümüzdeki dört hafta boyunca gündeminin en üstünde. Güneş'in Oğlak'a geçmesiyle emeğinin daha görünür olduğu bir döneme giriyorsun. Bugün işini ilgilendiren biriyle konuşurken lafı dolandırmadan ne istediğini söyle. Yıl bitmeden kapatmak istediğin işleri ikiye ayır: gerçekten yetişecek olanlar ve ocağa kalanlar. Akşam kendine sessiz bir saat ayır.",
+   "luckyColor": {
+    "name": "Kiremit",
+    "hex": "#C1440E"
+   },
+   "luckyNumber": 10
+  },
+  {
+   "sign": "boga",
+   "text": "Uzaklar bugün seni her zamankinden çok çağırıyor. Öğrenmek, gezmek ve ufkunu genişletmek isteyen tarafın uyanıyor. Yılbaşı için kısa bir kaçamak düşünüyorsan seçenekleri bugün karşılaştırmaya başla; yeni bir kurs ya da kalın bir kitap da aynı ferahlığı verebilir. İlişkilerde senden farklı düşünen birini sonuna kadar dinlemek sana yeni bir pencere açar. Gün biterken bir gezi belgeseli aç, gitmek istediğin yeri hayal et.",
+   "luckyColor": {
+    "name": "Mersin yeşili",
+    "hex": "#2E6B4F"
+   },
+   "luckyNumber": 3
+  },
+  {
+   "sign": "ikizler",
+   "text": "Ortak paralar, paylaşılan sorumluluklar ve kimseye kolayca açmadığın duygular bugün daha çok yer kaplıyor. Biriyle yürüttüğün bir hesabı netleştirmek ya da ertelenen bir konuşmayı açmak içindeki belirsizliği azaltır. Her şeyi şakaya vurma isteğin olabilir, ama bugün biraz derine inmek sana iyi gelir. Aşkta güven konusu öne çıkıyor; aklından geçeni saklamadan söylemek ikinizi yakınlaştırır.",
+   "luckyColor": {
+    "name": "Ayçiçeği",
+    "hex": "#FFC512"
+   },
+   "luckyNumber": 7
+  },
+  {
+   "sign": "yengec",
+   "text": "Karşı burcun Oğlak'ta Güneş parlarken ilişkiler ve ortaklıklar tam karşına oturuyor. Perşembe kendi burcunda gerçekleşecek dolunay öncesinde duyguların yükselebilir; kırgınlıkları biriktirmek yerine sakin bir dille konuşmak bugün en doğrusu. İş ortaklarınla ya da sevgilinle beklentileri açıkça konuşmak ikinizi de rahatlatır. Başkalarının ihtiyaçları arasında kendi isteklerini kaybetme.",
+   "luckyColor": {
+    "name": "Ay ışığı",
+    "hex": "#EDEBDD"
+   },
+   "luckyNumber": 2
+  },
+  {
+   "sign": "aslan",
+   "text": "Gündelik düzenin bugün sana sandığından fazlasını anlatıyor. Önümüzdeki haftalar iş akışını, yapılacaklar listeni ve kendine nasıl davrandığını gözden geçirmek için çok uygun. Masanda biriken küçük işleri bitirmek, büyük bir alkıştan daha çok rahatlatabilir. Göze batmadan yaptığın katkılar sandığından fazla kişi tarafından fark ediliyor. Yatmadan önce kısa bir yürüyüşe çık, hafta yeniden yerine otursun.",
+   "luckyColor": {
+    "name": "Safran",
+    "hex": "#F4C430"
+   },
+   "luckyNumber": 12
+  },
+  {
+   "sign": "basak",
+   "text": "Keyif, flört ve yaratıcılık bugün kapını çalıyor. Ciddiyetini bir kenara bırakıp sadece eğlendiğin bir şeye zaman ayırmak sana hak ettiğin nefesi verir. Bekârsan beklemediğin bir yerde hoş bir sohbet başlayabilir; ilişkin varsa birlikte yeni bir şey denemek araya giren mesafeyi kapatır. İşte mükemmeli beklemeden ilk taslağını göster, düzeltmeler sonra gelir. Bu gece sevdiğin bir filmi yeniden izle.",
+   "luckyColor": {
+    "name": "Ceviz kabuğu",
+    "hex": "#6B4F3A"
+   },
+   "luckyNumber": 5
+  }
+ ]
+}

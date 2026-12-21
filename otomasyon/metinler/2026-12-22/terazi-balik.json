@@ -1,0 +1,60 @@
+{
+ "dateLabel": "22 Aralık 2026",
+ "coverDate": "22 Aralık 2026 · Salı",
+ "signs": [
+  {
+   "sign": "terazi",
+   "text": "Ev, aile ve kökler bugün gündeminin merkezine yerleşiyor. Evinde değişmesini istediğin şeyleri ya da ailenle konuşmayı ertelediğin konuları düşünmeye başlıyorsun. Yılbaşı öncesi küçük bir dokunuş, bir köşeye yeni bir lamba ya da bitki koymak içini ferahlatır. İş yerinde herkesin arasında köprü olmaya çalışırken kendi sınırını da çiz. Gün kapanmadan bir büyüğünü ara, hal hatır sor.",
+   "luckyColor": {
+    "name": "Pembe kuvars",
+    "hex": "#F7CAC9"
+   },
+   "luckyNumber": 9
+  },
+  {
+   "sign": "akrep",
+   "text": "Mesajlar, telefonlar ve şehir içi koşturmacalar bugün gününün büyük bölümünü alıyor. Söylediklerin bu aralar daha çok ağırlık taşıyor; önemli bir e-postayı göndermeden önce bir kez daha oku. Kardeşin ya da komşunla yapacağın kısa bir sohbet sana pratik bir çözüm verebilir. Merak ettiğin bir konuya dair birkaç kaynak toplamak için de güzel bir gün. Akşam tek oturuşta bitecek ince bir kitap seç.",
+   "luckyColor": {
+    "name": "Mürdüm",
+    "hex": "#6C2C4E"
+   },
+   "luckyNumber": 6
+  },
+  {
+   "sign": "yay",
+   "text": "Yay sezonu kapanırken dikkatin cebine ve değer verdiğin şeylere kayıyor. Yeni yılın ilk haftalarına kadar bütçeni, zamanını ve emeğinin karşılığını daha net görebilirsin. Bugün yılbaşı alışverişine girişmeden önce bir liste yap ve o listeye sadık kal. Kendine verdiğin değeri başkasının onayına bağlama. Akşamı ellerinle bir şey yaparak geçir; yemek, örgü ya da evde küçük bir tamir.",
+   "luckyColor": {
+    "name": "Kraliyet moru",
+    "hex": "#6B3FA0"
+   },
+   "luckyNumber": 1
+  },
+  {
+   "sign": "oglak",
+   "text": "Doğum günü sezonun başladı, iyi ki varsın! Güneş burcuna geçti ve önümüzdeki dört hafta kendini yeniden tanımlamak, duruşuna yeni bir şey eklemek için senin zamanın. Bugün yeni yıla dair tek bir kişisel hedef belirle; uzun listeler yerine gerçekten istediğin şeye odaklan. Çevrendekiler senden fikir isteyebilir, bu konuda cömert ol. Günün sonunda kendini küçük bir şeyle şımart.",
+   "luckyColor": {
+    "name": "Antrasit",
+    "hex": "#383E42"
+   },
+   "luckyNumber": 8
+  },
+  {
+   "sign": "kova",
+   "text": "Yıl sonuna yaklaşırken içinde bir yavaşlama ihtiyacı var ve bunu dinlemek sana iyi gelir. Sahnenin arkasında kalmak, yazmak, düşünmek ve geride bıraktığın yılı sindirmek için uygun bir dönem başlıyor. Bugün kalabalık bir davete hayır demekten çekinme. İşte kimsenin görmediği ama önemli bir hazırlığı tamamla. Akşam defterine bu yıl seni en çok şaşırtan üç şeyi yaz.",
+   "luckyColor": {
+    "name": "Kristal mavisi",
+    "hex": "#68A9D8"
+   },
+   "luckyNumber": 4
+  },
+  {
+   "sign": "balik",
+   "text": "Arkadaşların, topluluklar ve gelecek yıla dair umutların bugün öne çıkıyor. Bir grup içinde üstlendiğin rol daha görünür hale geliyor. Yılbaşı için bir buluşma planlanıyorsa organizasyonda küçük bir görev al; bu, insanlarla bağını tazeler. Uzun zamandır içinde taşıdığın bir hayali güvendiğin biriyle paylaşmak ona somut bir şekil verir. Akşam eski bir dostunun mesajına cevap yaz.",
+   "luckyColor": {
+    "name": "Lagün yeşili",
+    "hex": "#3FA7A0"
+   },
+   "luckyNumber": 11
+  }
+ ]
+}

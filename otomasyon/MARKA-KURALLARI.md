@@ -52,7 +52,7 @@ Zemin: lacivert degrade + mor bulutsu parlama + çelik mavisi yan ışık + yumu
 - Samimi, sohbet havasında, yapay zekâ kokmayan. Kalıp ve robotik ifadeler yok.
 - Kullanılmayacak: "Yorumun tuttu mu?", "bu yorumun tam oturduğu kişiyi etiketle" gibi kalıplar.
 - Açıklama düzeni: başlık satırı · burç listesi cümlesi · bir samimi cümle (emoji en fazla 1) · "Doğum haritası, astrokartografi, sinastri, tarot ve kahve falı tek uygulamada: www.astrothica.com" · "Yorumlar eğlence ve kişisel farkındalık amaçlıdır." · hashtag'ler.
-- Burç kartı metinleri en fazla 2 satır.
+- 22 Aralık 2026'dan itibaren burç kartı: "Günün yorumu" başlıklı tek kartta 320–430 karakterlik genel yorum (en fazla ~9 satır) + şanslı renk/sayı. (Eski format: Aşk/İş/Enerji, en fazla 2 satır.)
 
 ## Onay
 
@@ -61,7 +61,7 @@ Zemin: lacivert degrade + mor bulutsu parlama + çelik mavisi yan ışık + yumu
 
 ## Günlük akış (13 Kasım 2026'dan itibaren)
 
-- Her gece 20:47 TSİ: ertesi günün 12 burç metni, 2 post (16 görsel) ve 13 hikâye otomatik hazırlanır ve GitHub'a yüklenir; Erkin'e özet bildirimi gider.
+- Her gece 20:47 TSİ: ertesi günün 12 burç için uzun genel yorumu, 2 post (16 görsel) ve 13 hikâye otomatik hazırlanır ve GitHub'a yüklenir; Erkin'e özet bildirimi gider.
 - Paylaşım: 09:00 TSİ Koç–Başak postu; 09:15 TSİ Terazi–Balık postu, hemen ardından 13 hikâye (Koç → Balık, sonra kapanış).
 - Kapak: üstte logo amblemi, altında ASTROTHICA yazısı.
 - "Şimdi paylaş" dendiğinde zamanlama yapılmaz, hemen paylaşılır.
@@ -69,5 +69,5 @@ Zemin: lacivert degrade + mor bulutsu parlama + çelik mavisi yan ışık + yumu
 ## Cümle özgünlüğü
 
 - Hiçbir gün ve hiçbir burçta aynı ya da benzer cümle kullanılmaz (aynı fikir, kalıp, açılış kelimesi ya da anahtar kelime tekrarı yok).
-- Kullanılan tüm cümleler `veri/kullanilan-cumleler.tsv` dosyasına eklenir; yeni cümleler bu listeyle karşılaştırılır.
+- Kullanılan tüm yorumlar `veri/kullanilan-yorumlar.tsv` dosyasına eklenir; yeni yorumlar hem paragraf hem cümle düzeyinde bu listeyle ve eski `veri/kullanilan-cumleler.tsv` ile karşılaştırılır.
 - Açıklamalardaki samimi cümle de her gün farklıdır.

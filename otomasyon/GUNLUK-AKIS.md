@@ -1,6 +1,6 @@
 # Astrothica günlük burç akışı (otomatik)
 
-Kuruluş: 15 Kasım 2026. Bu dosya, zamanlanmış görevlerin her gün uyguladığı adımları anlatır. Görevlerin metni kısa tutuldu; asıl talimat burasıdır. Akış değişecekse önce bu dosya güncellenir.
+Kuruluş: 15 Kasım 2026. **22 Aralık 2026'dan itibaren UZUN GENEL YORUM formatı** (Erkin 21 Aralık'ta onayladı; tek cümlelik Aşk/İş/Enerji kartları bırakıldı). Bu dosya, zamanlanmış görevlerin her gün uyguladığı adımları anlatır. Görevlerin metni kısa tutuldu; asıl talimat burasıdır. Akış değişecekse önce bu dosya güncellenir.
 
 Bütün saatler TSİ (Europe/Istanbul). Instagram: @astrothica, IG kullanıcı kimliği `40813486448250208`, Composio bağlantısı "astrothica".
 
@@ -8,7 +8,7 @@ Bütün saatler TSİ (Europe/Istanbul). Instagram: @astrothica, IG kullanıcı k
 
 | Saat (TSİ) | Görev | Ne yapar |
 |---|---|---|
-| 20:47 | Gece hazırlığı | Ertesi günün 36 cümlesini yazar, denetler, 16 post + 13 hikâye görselini üretir, bu depoya `<tarih>/` altına yükler, en son `<tarih>/paylasim.json` dosyasını yazar. |
+| 20:47 | Gece hazırlığı | Ertesi günün 12 uzun genel yorumunu yazar, denetler, 16 post + 13 hikâye görselini üretir, bu depoya `<tarih>/` altına yükler, en son `<tarih>/paylasim.json` dosyasını yazar. |
 | 09:00 | Koç–Başak postu | `paylasim.json` içindeki `koc-basak` postunu paylaşır. Hikâye paylaşmaz. |
 | 09:15 | Terazi–Balık postu + 13 hikâye | `terazi-balik` postunu, ardından 13 hikâyeyi sırayla paylaşır. |
 
@@ -16,9 +16,10 @@ Onay: Erkin 15 Kasım 2026'da günlük burç postlarının ve hikâyelerin her g
 
 ## Klasörler
 
-- `otomasyon/sablon/` — Remotion şablonu (`render_post.py`, `render_story.py`, `src/carousel/`). `node_modules` depoda yok; `render_gun.sh` ilk çalıştırmada `npm ci` yapar.
+- `otomasyon/sablon/` — Remotion şablonu (`render_uzun.py` → `SignLong` / `StoryLong` bileşenleri, `src/carousel/Slides.tsx`; eski `render_post.py`, `render_story.py` artık kullanılmıyor). `node_modules` depoda yok; `render_gun.sh` ilk çalıştırmada `npm ci` yapar.
 - `otomasyon/metinler/<tarih>/` — `koc-basak.json`, `terazi-balik.json`, `aciklama.json`, üretilen `*-aciklama.txt`.
-- `otomasyon/veri/kullanilan-cumleler.tsv` — şimdiye kadar kullanılan bütün kart cümleleri (tarih, burç, başlık, cümle).
+- `otomasyon/veri/kullanilan-yorumlar.tsv` — 22 Aralık 2026'dan itibaren yayımlanan bütün uzun yorumlar (tarih, burç, yorum).
+- `otomasyon/veri/kullanilan-cumleler.tsv` — eski formatın kart cümleleri (8 Kasım–9 Aralık); yeni yorumlar bunlarla da karşılaştırılır.
 - `otomasyon/veri/sans-renk-sayi.tsv` — şanslı renk/sayı geçmişi.
 - `otomasyon/veri/aciklama-cumleleri.tsv` — açıklamalardaki samimi cümlelerin geçmişi.
 - `otomasyon/araclar/` — `kontrol_metin.py`, `render_gun.sh`, `hazirla.py`, `ortak.py`.
@@ -31,14 +32,18 @@ Onay: Erkin 15 Kasım 2026'da günlük burç postlarının ve hikâyelerin her g
 2. Depoyu al: `add_repo` (erkinyazici/astrothica-media, push) → `git clone --depth 1 … /home/claude/astrothica-media` (uzun zaman aşımı ver). `git config user.name "Astrothica Bot"`, `user.email "bot@astrothica.com"`.
 3. `otomasyon/MARKA-KURALLARI.md` dosyasını oku. Son 3 günün `metinler/*/` JSON'larına ve `veri/*.tsv` dosyalarına bak (ton ve çeşitlilik için).
 4. `otomasyon/metinler/<tarih>/` altına yaz:
-   - `koc-basak.json` ve `terazi-balik.json`: yapı `otomasyon/metinler/2026-11-13/` örnekleriyle birebir aynı. `dateLabel` = "16 Kasım 2026" biçimi, `coverDate` = "16 Kasım 2026 · Pazartesi". Burç sırası: koc, boga, ikizler, yengec, aslan, basak / terazi, akrep, yay, oglak, kova, balik. Her burçta Aşk, İş, Enerji.
-   - `aciklama.json`: `{"koc-basak": "…", "terazi-balik": "…"}` — her post için tek samimi cümle (emoji en fazla 1). Günü hesaba kat (haftanın günü, varsa gökyüzü olayı: ör. 22 Kasım Güneş Yay'a geçiyor, 24 Kasım İkizler'de dolunay). Sondaki "Diğer altı burç 15 dakika sonra burada." / "Koç'tan Başak'a yorumlar bir önceki postta." cümlelerini YAZMA; `hazirla.py` ekliyor.
-   - Cümle kuralları: Türkçe, samimi, gündelik, somut; yapay zekâ kokan kalıplar yok ("evren sana…", "enerjiler hizalanıyor" gibi). 35–70 karakter (kart en fazla 2 satır). Kesin kehanet ya da sağlık/para vaadi yok. Aynı gün içinde iki cümle aynı kelimeyle başlamaz. Renkler çeşitli (aynı burçta son 7 günde kullanılan renk yok), hex gerçek renge uygun; sayı 1–12.
-5. `python3 otomasyon/araclar/kontrol_metin.py <tarih>` → TAMAM çıkana kadar sorunlu cümleleri yeniden yaz (benzer cümleyi kelime değiştirerek kurtarmaya çalışma, yeni bir fikir yaz).
-6. `bash otomasyon/araclar/render_gun.sh <tarih>` (2–3 dk). Sonra `/tmp/pafta-*.jpg` üç paftayı Read ile aç ve kontrol et: taşma, 3. satıra düşen metin, kayan hizalama, yanlış tarih. Şüpheli bir görsel varsa tam boyutunu aç. Sorun varsa metni kısalt, 5–6'yı tekrarla.
+   - `koc-basak.json` ve `terazi-balik.json`: yapı `otomasyon/metinler/2026-12-22/` örnekleriyle birebir aynı: `{"dateLabel": "22 Aralık 2026", "coverDate": "22 Aralık 2026 · Salı", "signs": [{"sign", "text", "luckyColor": {"name", "hex"}, "luckyNumber"}]}`. Burç sırası: koc, boga, ikizler, yengec, aslan, basak / terazi, akrep, yay, oglak, kova, balik.
+   - `text`: burcun GÜNÜN GENEL YORUMU, tek paragraf, **320–430 karakter**, 4–6 cümle. Aşk, iş, ruh hali ve günün bir anını (sabah/öğle/akşam) doğal bir akışla birleştirir; ayrı başlık yok.
+   - Yorumu o günün gerçek gökyüzüne dayandır: Güneş'in bulunduğu burç o burç için hangi hayat alanına denk geliyorsa (Güneş burcundan sayılan ev) temayı oradan seç; yakındaki yeniay/dolunay, burç geçişleri gibi olayları sadece eminsen an. Emin olmadığın gezegen konumu/saat yazma.
+   - Ton: Türkçe, samimi, sohbet havasında, somut ve gündelik. Kesin kehanet, sağlık/para vaadi, korkutma yok. Yapay zekâ kokan kalıplar yok ("evren sana…", "enerjiler hizalanıyor", "kozmik" vb.). Paragraflar aynı kalıpla bitmesin (her birinin son cümlesi "Akşam…" olmasın; çeşitlendir).
+   - Hiçbir yorum, hiçbir cümle daha önceki günlerdekine benzemez. Aynı gün içinde iki yorum aynı kelimeyle başlamaz.
+   - Şanslı renk: aynı burçta son 7 günde kullanılmamış, ad en fazla 16 karakter, hex gerçek renge uygun. Sayı 1–12.
+   - `aciklama.json`: `{"koc-basak": "…", "terazi-balik": "…"}` — her post için tek samimi cümle (emoji en fazla 1); günü hesaba kat (haftanın günü, gökyüzü olayı, mevsim). Sondaki "Diğer altı burç 15 dakika sonra burada." / "Koç'tan Başak'a yorumlar bir önceki postta." cümlelerini YAZMA; `hazirla.py` ekliyor.
+5. `python3 otomasyon/araclar/kontrol_metin.py <tarih>` → TAMAM çıkana kadar sorunlu yorumları/cümleleri yeniden yaz (benzer cümleyi kelime değiştirerek kurtarmaya çalışma, yeni bir fikir yaz).
+6. `bash otomasyon/araclar/render_gun.sh <tarih>` (2–3 dk). Sonra `/tmp/pafta-*.jpg` üç paftayı Read ile aç ve kontrol et: taşma, 3. satıra düşen metin, kayan hizalama, yanlış tarih. Şüpheli bir görsel varsa tam boyutunu aç. Sorun varsa metni kısalt, 5–6'yı tekrarla. (Yorum kartı en fazla ~9 satır; 430 karakterin üstü taşabilir.)
 7. `python3 otomasyon/araclar/hazirla.py <tarih>` → açıklamaları ve `paylasim.json`'ı yazar, `veri/*.tsv`'ye ekler.
 8. `git add -A && git commit -m "<tarih> günlük burç içerikleri" && git -c push.negotiate=true push origin main`. Push reddedilirse `git pull --rebase` sonra tekrar push. Push sonrası `curl -sf https://raw.githubusercontent.com/erkinyazici/astrothica-media/main/<tarih>/paylasim.json` ile dosyanın yayında olduğunu doğrula (önbellek yüzünden birkaç dakika gecikebilir).
-9. Erkin'e Türkçe kısa özet: tarih, iki samimi cümle, örnek 2–3 burç cümlesi, görsel klasörünün GitHub adresi (`https://github.com/erkinyazici/astrothica-media/tree/main/<tarih>`), sabah 09:00 ve 09:15'te otomatik paylaşılacağı. Hata olduysa neyin eksik kaldığını yaz; yarım iş varsa `paylasim.json`'ı YAZMA ki sabah görevleri yanlış bir şey paylaşmasın.
+9. Erkin'e Türkçe kısa özet: tarih, iki samimi cümle, 2 burcun yorumundan birer kısa alıntı, görsel klasörünün GitHub adresi (`https://github.com/erkinyazici/astrothica-media/tree/main/<tarih>`), sabah 09:00 ve 09:15'te otomatik paylaşılacağı. Hata olduysa neyin eksik kaldığını yaz; yarım iş varsa `paylasim.json`'ı YAZMA ki sabah görevleri yanlış bir şey paylaşmasın.
 
 ## SABAH PAYLAŞIMI (09:00 ve 09:15)
 

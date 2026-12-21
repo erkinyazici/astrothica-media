@@ -11,7 +11,7 @@ def aciklama(grup, burclar, sonraki):
     liste = ', '.join(adlar[:-1]) + ' ve ' + adlar[-1]
     tags = ' '.join(['#burç', '#burçyorumu', '#günlükburç', '#astroloji'] + ['#' + ETIKET[b] for b in burclar] + ['#astrothica'])
     return (f'Günlük burç yorumu · {etiket_tarih(d)}, {gun_adi(d)}\n\n'
-            f'{liste} için bugünün aşk, iş ve enerji yorumları.\n\n'
+            f'{liste} için günün genel yorumu. Burcunu bulmak için kaydır, akşam tekrar bakmak için kaydet.\n\n'
             f'{a[grup].strip()} {sonraki}\n\n'
             'Doğum haritası, astrokartografi, sinastri, tarot ve kahve falı tek uygulamada: www.astrothica.com\n\n'
             'Yorumlar eğlence ve kişisel farkındalık amaçlıdır.\n\n' + tags)
@@ -36,7 +36,7 @@ cum, ren = [], []
 for g in ('koc-basak', 'terazi-balik'):
     for s in json.load(open(f'{klas}/{g}.json'))['signs']:
         ren.append(f"{gun}\t{s['sign']}\t{s['luckyColor']['name']}\t{s['luckyNumber']}")
-        cum += [f"{gun}\t{s['sign']}\t{i['label']}\t{i['text'].strip()}" for i in s['items']]
-ekle('kullanilan-cumleler.tsv', cum); ekle('sans-renk-sayi.tsv', ren)
+        cum.append(f"{gun}\t{s['sign']}\t{s['text'].strip()}")
+ekle('kullanilan-yorumlar.tsv', cum); ekle('sans-renk-sayi.tsv', ren)
 ekle('aciklama-cumleleri.tsv', [f"{gun}\t{g}\t{a[g].strip()}" for g in ('koc-basak', 'terazi-balik')])
 print('hazır:', f'{gun}/paylasim.json')
