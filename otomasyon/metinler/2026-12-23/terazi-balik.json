@@ -1,0 +1,60 @@
+{
+ "dateLabel": "23 Aralık 2026",
+ "coverDate": "23 Aralık 2026 · Çarşamba",
+ "signs": [
+  {
+   "sign": "terazi",
+   "text": "Sorumluluklarınla evdeki huzur arasında bugün ip cambazı gibi yürüyebilirsin. Perşembe gerçekleşecek dolunay iş hayatındaki bir konuyu görünür kılacak, o yüzden yarım kalan bir dosyayı bugün toparlamak işine yarar. Ev tarafında kalabalığa değil, küçük bir sofraya ve sıcak bir çorbaya ihtiyacın var. Kahvaltıda büyüklerinden birinin eski bir tarifini sor. Kibarca 'şimdi olmaz' diyebilmek bu haftanın armağanı.",
+   "luckyColor": {
+    "name": "Gül kurusu",
+    "hex": "#C08081"
+   },
+   "luckyNumber": 12
+  },
+  {
+   "sign": "akrep",
+   "text": "Sokaklar, otobüs durakları ve ufak ayak işleri bugün gününün dokusunu oluşturuyor. Yolda karşılaştığın bir tanıdıkla iki dakikalık sohbet aklındaki bir soruya beklenmedik bir cevap verebilir. Dolunaya yaklaşırken uzak bir yere gitme ya da yeni bir şey öğrenme isteğin kabarıyor; bunu not al, aceleyle bilet alma. Aşkta bir sesli mesaj, uzun yazışmalardan daha sıcak gelir. Öğle arası bir atölye programına göz at.",
+   "luckyColor": {
+    "name": "Şarap",
+    "hex": "#722F37"
+   },
+   "luckyNumber": 9
+  },
+  {
+   "sign": "yay",
+   "text": "Cüzdanın ve zamanın bugün senden aynı soruyu soruyor: neye harcamaya değer? Dolunaya doğru biriyle ortak bir masraf meselesi gündeme gelebilir; sakin kalıp rakamları açıkça konuşursan çözüm kolaylaşır. Sabah evden çıkmadan önce üç maddelik bir öncelik listesi yap. Aşkta kıskançlık kıpırdanırsa onu suçlama değil, merak cümlesiyle dile getir. Gün biterken bu yıl kendine verdiğin en güzel hediyenin ne olduğunu düşün.",
+   "luckyColor": {
+    "name": "Mandalina",
+    "hex": "#F28C28"
+   },
+   "luckyNumber": 5
+  },
+  {
+   "sign": "oglak",
+   "text": "Herkesin gözü bugün sende, ama asıl önemli olan senin kendine nasıl baktığın. Güneş burcunda ilerlerken saçını değiştirmek, dolabındaki bir parçayı yenilemek ya da sadece dik durmak bile iyi hissettirir. Perşembe karşı burcundaki dolunay ilişkileri öne çıkaracak; bugün partnerine ya da yakın bir ortağına neye ihtiyaç duyduğunu sor. Öğleden önce önemli bir kararı yazıya dök, akşam yeniden oku.",
+   "luckyColor": {
+    "name": "Taş grisi",
+    "hex": "#8B8680"
+   },
+   "luckyNumber": 4
+  },
+  {
+   "sign": "kova",
+   "text": "Perdenin arkasında, kimse bakmazken yaptığın işler bugün en verimlisi. Sabahın sessiz saatlerinde zihnin daha berrak; zor bir yazıyı ya da planı o saate sakla. Dolunaya doğru gündelik rutinin seni sıkıştırabilir, masanı toplamak ya da mutfağı düzenlemek bile içini açar. Aşkta yüksek sesli jestler değil, küçük ve sessiz ilgiler konuşuyor. Bir arkadaşın derdini anlatırsa çözüm sunmadan sadece dinle.",
+   "luckyColor": {
+    "name": "Elektrik mavisi",
+    "hex": "#3E8EDE"
+   },
+   "luckyNumber": 11
+  },
+  {
+   "sign": "balik",
+   "text": "Romantik hayallerin bugün yüksek sesle konuşuyor ve bunu bastırmana gerek yok. Dolunay aşk ve yaratıcılık köşeni ışıtmaya hazırlanırken içindeki şiiri, şarkıyı ya da resmi ortaya çıkarmak için güzel bir gün. Arkadaş grubunla yılbaşı planı yaparken herkesin bütçesini gözet. Öğleden sonra sevdiğin birine sebepsiz bir iltifat et. Yatmadan önce aklına gelen bir dizeyi not et, sabah ona yeniden bak.",
+   "luckyColor": {
+    "name": "Deniz köpüğü",
+    "hex": "#93E9BE"
+   },
+   "luckyNumber": 8
+  }
+ ]
+}

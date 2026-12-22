@@ -1,0 +1,60 @@
+{
+ "dateLabel": "23 Aralık 2026",
+ "coverDate": "23 Aralık 2026 · Çarşamba",
+ "signs": [
+  {
+   "sign": "koc",
+   "text": "Kariyer ile ev arasındaki çekişme bugün sana iki farklı yönden sesleniyor. Bir yanda yıl sonu teslimleri, öbür yanda evdekilerin seninle biraz daha vakit geçirme isteği var. Sabah en zor görevi ilk saatlere koyarsan öğleden sonra nefes alırsın. Perşembe Yengeç'teki dolunay ev tarafını aydınlatacak; bugünden bir aile yemeği planlamak iyi fikir. Yöneticine bir öneri sunacaksan rakamla destekle.",
+   "luckyColor": {
+    "name": "Bordo",
+    "hex": "#800020"
+   },
+   "luckyNumber": 7
+  },
+  {
+   "sign": "boga",
+   "text": "Merakın bugün seni bilmediğin sokaklara, okumadığın yazarlara doğru itiyor. Kafandaki bir soruyu cevaplamak için öğleden önce yarım saat ayır, notlarını telefona değil kâğıda al. Yakın çevrendeki biri uzak bir şehirden ilginç bir haber getirebilir. Sevgilinle küçük bir anlaşmazlıkta inat etmek yerine onun bakış açısını tek cümleyle özetlemeyi dene. Yeni bir dile merak salmak için de tam sırası.",
+   "luckyColor": {
+    "name": "Zeytin yeşili",
+    "hex": "#708238"
+   },
+   "luckyNumber": 6
+  },
+  {
+   "sign": "ikizler",
+   "text": "Hesap kitap kadar kalbin de bugün dürüst bir sayım istiyor. Sabah kahveni içerken neye gerçekten değer verdiğini, neye alışkanlıktan tutunduğunu bir düşün. Yakın biriyle aranda konuşulmadan kalan bir mesele varsa öğle saatinden sonra yumuşak bir girişle açabilirsin. Şakalarının altında daha ciddi bir ihtiyaç var; onu gizlemek zorunda değilsin. İş yerinde sana emanet edilen bilgiyi kimseyle paylaşma.",
+   "luckyColor": {
+    "name": "Limon sarısı",
+    "hex": "#FFF44F"
+   },
+   "luckyNumber": 3
+  },
+  {
+   "sign": "yengec",
+   "text": "Dolunaya saatler kalmışken içindeki dalgalar bugün sana alışkın olduğundan biraz daha yüksek gelebilir. Ufak bir söz olduğundan fazla dokunursa cevap vermeden önce bir bardak su iç, sonra konuş. Oğlak'taki Güneş ilişkileri karşına koymaya devam ediyor; ben ile biz arasındaki dengeyi yeniden kurmanın tam sırası. Öğleden sonraki bir görüşmede sınırını nazikçe çizersen işler kolaylaşır.",
+   "luckyColor": {
+    "name": "İnci",
+    "hex": "#EAE0C8"
+   },
+   "luckyNumber": 2
+  },
+  {
+   "sign": "aslan",
+   "text": "Bedenin bugün sana yavaşla diyorsa bu sesi duymazdan gelme. Dolunay yaklaşırken uyku düzenin ve iç dünyan, yapılacaklar listen kadar önemli. Sabah işe başlamadan önce telefonu yarım saat uzak tut, günün ritmini sen belirle. Bir iş arkadaşın sessizce yardımına ihtiyaç duyabilir; desteğini alkış beklemeden ver. Akşamı ışıkları kısıp sevdiğin bir müzikle, ekranlardan uzak geçirmek seni toparlar.",
+   "luckyColor": {
+    "name": "Bakır",
+    "hex": "#B87333"
+   },
+   "luckyNumber": 1
+  },
+  {
+   "sign": "basak",
+   "text": "Çocuksu, oyunbaz bir tarafın bugün sahneye çıkmak istiyor; ona izin ver. Arkadaş grubundaki bir plan, dolunaya doğru beklediğinden daha neşeli bir hal alabilir. Kalbinde biri varsa ona uzun bir mesaj yerine kısa ve esprili bir not bırak, gerisi kendiliğinden gelir. İşte bir sunumu renklendirmek için küçük bir çizim ya da örnek ekle. Öğle saatinde yarım kalan hobine on beş dakika ayırmak bile moralini yükseltir.",
+   "luckyColor": {
+    "name": "Adaçayı",
+    "hex": "#9CAF88"
+   },
+   "luckyNumber": 10
+  }
+ ]
+}
