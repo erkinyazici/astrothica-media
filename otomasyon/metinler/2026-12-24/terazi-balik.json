@@ -1,0 +1,60 @@
+{
+ "dateLabel": "24 Aralık 2026",
+ "coverDate": "24 Aralık 2026 · Perşembe",
+ "signs": [
+  {
+   "sign": "terazi",
+   "text": "Kariyerindeki bir mesele bugün sahne ışığı altına giriyor. Dolunay iş köşende parlarken emeğinin karşılığını ya da eksik kalan bir parçayı açıkça görebilirsin. Güneş ise evine ve ailene sesleniyor; iki taraf arasında koşarken kendine bir mola hakkı tanı. Bir yöneticiyle konuşacaksan tartışmayı değil sonucu öne koy. Gün ne kadar yorucu geçerse geçsin, mutfakta sevdiğin bir yemeği pişirmek seni yeniden kendine getirir.",
+   "luckyColor": {
+    "name": "Lila",
+    "hex": "#C8A2C8"
+   },
+   "luckyNumber": 3
+  },
+  {
+   "sign": "akrep",
+   "text": "Uzak bir şehir, yarım kalmış bir eğitim ya da hiç tanımadığın bir kültür bugün aklını çeliyor. Dolunay dokuzuncu evinde dolarken inandığın bir fikri yeniden tartmak için iyi bir zaman. Güneş ise yakın çevrene, mesajlarına ve komşularına dikkat çekiyor. Sabah kahvesi eşliğinde merak ettiğin bir konuda kısa bir video izle, öğrendiğini birine anlat. Sevgilinle gelecek yaz için bir rota çizmek ikinizi de heyecanlandırır.",
+   "luckyColor": {
+    "name": "Vişne",
+    "hex": "#8E1B2E"
+   },
+   "luckyNumber": 8
+  },
+  {
+   "sign": "yay",
+   "text": "Paylaşılan şeyler bugün en çok kafanı kurcalayan konu. Dolunay ortak hesaplar, kira ya da fatura gibi meseleleri ve biriyle kurduğun güven bağını gündeme getirebilir. Güneş kendi kazancına ve yeteneklerine bakmanı istiyor; neyi iyi yaptığını bir kâğıda dök. Duygusal bir konuşmada şakaya kaçmak yerine bir an sus ve dinle. Gece içinde tuttuğun bir kırgınlığı yazıp sonra o kâğıdı yırtmak seni hafifletir.",
+   "luckyColor": {
+    "name": "Çivit mavisi",
+    "hex": "#2E4A9E"
+   },
+   "luckyNumber": 10
+  },
+  {
+   "sign": "oglak",
+   "text": "Karşındaki insan bugün sana bir ayna tutuyor. Dolunay karşı burcunda, ilişkiler köşende dolarken partnerinin, iş ortağının ya da yakın bir dostunun duyguları senin planlarından daha çok yer kaplayabilir. Burcundaki Güneş sözünü söyleme gücü veriyor, ama bugün dinlemek kazandırır. Öğle arasında birine içten bir teşekkür mesajı yaz. Doğum günü sezonundasın; kendine bir tatlı ısmarlamayı unutma.",
+   "luckyColor": {
+    "name": "Avcı yeşili",
+    "hex": "#355E3B"
+   },
+   "luckyNumber": 7
+  },
+  {
+   "sign": "kova",
+   "text": "Dağınık bir masa bugün sana dünyanın en büyük engeli gibi gelebilir. Dolunay günlük düzen köşende dolarken ertelediğin küçük işler bir anda gözüne batıyor; birini seç ve bitir, gerisi bekleyebilir. Güneş hâlâ sahne arkasında kalmanı öneriyor, yeni işlere atılmak yerine eldekini toparla. Bir kediyle oynamak ya da bir bitkiyi sulamak ruh halini değiştirir. İş arkadaşına yaptığın iyiliği hesaba yazma.",
+   "luckyColor": {
+    "name": "Gök mavisi",
+    "hex": "#87CEEB"
+   },
+   "luckyNumber": 5
+  },
+  {
+   "sign": "balik",
+   "text": "Yaratıcı bir kıvılcım bugün seni ele geçirebilir. Dolunay aşk ve keyif köşende parlarken bir şarkı yazmak, resim yapmak ya da sevdiğin biriyle doya doya gülmek sana çok iyi gelir. Güneş ise arkadaşlarını ve topluluklarını öne çıkarıyor; bir grup sohbetinde sessiz kalmak yerine fikrini söyle. Çocuklarla vakit geçiriyorsan onların oyununa katıl. Kalbinde bekleyen bir itirafı bugün olmasa da bu hafta dile getir.",
+   "luckyColor": {
+    "name": "Lavanta",
+    "hex": "#B57EDC"
+   },
+   "luckyNumber": 1
+  }
+ ]
+}

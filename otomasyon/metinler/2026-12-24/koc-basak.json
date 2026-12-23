@@ -1,0 +1,60 @@
+{
+ "dateLabel": "24 Aralık 2026",
+ "coverDate": "24 Aralık 2026 · Perşembe",
+ "signs": [
+  {
+   "sign": "koc",
+   "text": "Evdeki sesler bugün masandaki dosyalardan daha yüksek çıkıyor. Yengeç'teki dolunay aile tarafında birikmiş bir konuyu gün yüzüne çıkarabilir; savunmaya geçmeden önce karşındakinin aslında ne istediğini sor. Oğlak'taki Güneş hedeflerine bakmanı istese de ikisini aynı güne sığdırmak zorunda değilsin. Öğleden sonra işten erken çıkabiliyorsan çık. Aile grubuna komik bir fotoğraf at; gülüşmeler sofradaki gerginliği dağıtır.",
+   "luckyColor": {
+    "name": "Nar kırmızısı",
+    "hex": "#C0392B"
+   },
+   "luckyNumber": 4
+  },
+  {
+   "sign": "boga",
+   "text": "Kelimelerin bugün dinleyenin aklında uzun süre kalacak. Dolunay iletişim köşende parlarken uzun süredir sustuğun bir şeyi söyleme isteği kabarabilir; söyle, ama sesini yükseltmeden. Mahalle bakkalıyla ettiğin iki laf bile gününe beklemediğin bir tat katabilir. Güneş hâlâ uzak ufukları işaret ediyor, yeni yılda öğrenmek istediğin şeyin adını koy. Öğle yemeğini telefona bakmadan ye; kafandaki cümleler kendiliğinden toparlanır.",
+   "luckyColor": {
+    "name": "Fıstık yeşili",
+    "hex": "#93C572"
+   },
+   "luckyNumber": 9
+  },
+  {
+   "sign": "ikizler",
+   "text": "Cebinle kalbin bugün aynı masaya oturuyor. Dolunay neye para ve zaman harcadığını gözünün önüne seriyor; unuttuğun bir aboneliği iptal etmek ya da küçük bir borcu kapatmak içini rahatlatabilir. Biriyle paylaştığın bir sırrın ağırlığı da hafiflemeye hazır. Sabah yataktan kalkmadan kendine bu yıl neyi borçlu olduğunu düşün. Sevdiğin kişiye pahalı bir hediye değil, el yazısıyla bir kart daha çok şey anlatır.",
+   "luckyColor": {
+    "name": "Kehribar",
+    "hex": "#FFBF00"
+   },
+   "luckyNumber": 2
+  },
+  {
+   "sign": "yengec",
+   "text": "Işık bugün doğrudan senin üstüne düşüyor, çünkü yılın son dolunayı kendi burcunda. Son aylarda kendin için verdiğin kararların sonuçlarını daha net görebilirsin; bazı duygular da hiç haber vermeden kabarabilir. Bunu ayıp sayma, sadece kime anlattığını seç. Oğlak'taki Güneş partnerinle aranda bir ayna tutuyor; ondan bir şey beklerken önce kendin söyle. Gece uzun bir duş, günün bütün tuzunu alır.",
+   "luckyColor": {
+    "name": "Gümüş",
+    "hex": "#C0C0C0"
+   },
+   "luckyNumber": 12
+  },
+  {
+   "sign": "aslan",
+   "text": "Uykun bugün altın değerinde. Dolunay iç dünyanı, rüyalarını ve kimseye göstermediğin yorgunluğu aydınlatıyor; bu yüzden kalabalık yerine birkaç sakin saat seç. Güneş iş düzenini yeniden kurmanı isterken listeden bir maddeyi gönül rahatlığıyla yarına bırakabilirsin. Öğleden sonra eski bir fotoğraf albümünü karıştırmak duygularını yumuşatır. İçinden geçen bir özrü dile getirmek de omzundaki yükü indirir.",
+   "luckyColor": {
+    "name": "Bal rengi",
+    "hex": "#D89B2B"
+   },
+   "luckyNumber": 6
+  },
+  {
+   "sign": "basak",
+   "text": "Arkadaş çevren bugün sana beklemediğin bir sürprizle yaklaşabilir. Dolunay gruplar ve gelecek umutları köşende dolarken bir topluluk içinde nerede durduğunu daha iyi görürsün. Güneş ise eğlence ve aşk tarafını ısıtmaya devam ediyor; ciddi tavrını bir saatliğine kapıda bırak. Bir dostunla sıcak çikolata içmeye çıkmak bugünün en güzel planı olabilir. Yeni yıl için kurduğun hayali birine anlatmak onu gerçeğe yaklaştırır.",
+   "luckyColor": {
+    "name": "Kahve",
+    "hex": "#6F4E37"
+   },
+   "luckyNumber": 11
+  }
+ ]
+}
