@@ -1,0 +1,60 @@
+{
+ "dateLabel": "25 Aralık 2026",
+ "coverDate": "25 Aralık 2026 · Cuma",
+ "signs": [
+  {
+   "sign": "terazi",
+   "text": "Kapını kapattığın an başlayan huzur bugün en kıymetli şeyin. Güneş dördüncü evinde ilerlerken yuvanla, ailenle ve kendi köklerinle ilgili konular ağırlık kazanıyor. Dolunayın iş tarafında açtığı tartışma yavaş yavaş yatışıyor; sonucu hafta sonundan sonra değerlendir. Kardeşinle ya da kuzeninle eski bir bayram anısını konuşmak seni güldürür. Battaniyeni al, cuma gecesini kendi koltuğunda geçir.",
+   "luckyColor": {
+    "name": "Pudra pembe",
+    "hex": "#F3CFC6"
+   },
+   "luckyNumber": 6
+  },
+  {
+   "sign": "akrep",
+   "text": "Telefonunda okunmamış duran mesajlara bugün tek tek dönmek zihnindeki dağınıklığı azaltır. Güneş üçüncü evinde ilerlerken kısa yolculuklar, yeni bir kurs ya da komşularla sohbet gündemde. Dolunayın sana açtığı geniş bakış açısını şimdi günlük hayatına taşıma zamanı; okuduğun bir fikri kendi cümlelerinle birine anlat. Aşkta gizemli kalmak yerine açık konuşmak bugün çok daha çekici duruyor.",
+   "luckyColor": {
+    "name": "Gece mavisi",
+    "hex": "#191970"
+   },
+   "luckyNumber": 11
+  },
+  {
+   "sign": "yay",
+   "text": "Emeğinin karşılığını istemek konusunda bugün içinde daha cesur bir ses yükseliyor. Güneş ikinci evinde ilerlerken yeteneklerine nasıl değer biçtiğine dikkat et; bir işi bedavaya yapmaya alıştıysan bunu yeniden düşün. Ortak meselelerde kabaran duygular sakinleşiyor, biriyle aranda kalan tatsızlığı tatlıya bağlamak kolaylaşır. Öğle yemeğinde kendine sevdiğin bir şey ısmarla. Yeni yıl için tek bir birikim hedefi koy.",
+   "luckyColor": {
+    "name": "Menekşe",
+    "hex": "#8F5E99"
+   },
+   "luckyNumber": 7
+  },
+  {
+   "sign": "oglak",
+   "text": "Kendi hızında yürümek bugün herkesin temposuna uymaya çalışmaktan çok daha rahatlatıcı. Burcundaki Güneş yeni yaşının eşiğinde kim olmak istediğini düşündürüyor. Dolunayın ilişkilerde kabarttığı dalga geri çekilirken partnerinle sakin bir kahvaltı yapmak aradaki havayı yumuşatır. İş tarafında aceleye getirilmiş bir teklif gelirse düşünmek için süre iste. Gece sevdiğin bir şarkıyla tek başına dans et.",
+   "luckyColor": {
+    "name": "Kömür",
+    "hex": "#36454F"
+   },
+   "luckyNumber": 10
+  },
+  {
+   "sign": "kova",
+   "text": "Sessizlik bugün senin en iyi çalışma arkadaşın. Güneş on ikinci evinde ilerlerken yıl boyunca biriktirdiğin yorgunluğu fark ediyor, onu bırakmak için alan arıyorsun. Dolunayın günlük düzenine getirdiği karışıklık hafifliyor; yarım kalan bir işi kimseye haber vermeden bitirebilirsin. Aşkta gösterişten uzak bir jest, örneğin sıcak bir çay demlemek, sevdiğine çok şey anlatır. Rüyalarını yazmak için yatağının yanına defter koy.",
+   "luckyColor": {
+    "name": "Turkuaz",
+    "hex": "#40E0D0"
+   },
+   "luckyNumber": 4
+  },
+  {
+   "sign": "balik",
+   "text": "Grup sohbetinde bugün ortaya attığın bir fikir beklediğinden fazla ilgi görebilir. Güneş on birinci evinde dolaşırken dostluklar ve paylaşılan hayaller gündemin merkezinde. Dolunayın aşk köşende yaktığı kıvılcım hâlâ sıcak; hislerini süslü kelimelerle değil, sade bir cümleyle anlat. Arkadaşlarınla kafa kafaya verdiğin ortak bir proje sana yeni bir heyecan katar. Akşamüstü kısa bir yürüyüş de gününü renklendirir.",
+   "luckyColor": {
+    "name": "Okyanus mavisi",
+    "hex": "#0077BE"
+   },
+   "luckyNumber": 6
+  }
+ ]
+}
