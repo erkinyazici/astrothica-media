@@ -1,0 +1,60 @@
+{
+ "dateLabel": "26 Aralık 2026",
+ "coverDate": "26 Aralık 2026 · Cumartesi",
+ "signs": [
+  {
+   "sign": "terazi",
+   "text": "Bugün dışarıdaki her davetten çok kendi evin seni çağırıyor. Güneş kökler ve aile köşende ilerlerken eski bir sandığı açmak, bir rafı yeniden dizmek ya da çocukluk eşyalarına dokunmak içini ısıtır. Yılbaşı süslerini henüz asmadıysan cumartesi tam zamanı. Kalabalık bir aile ziyaretinde herkesi barıştırma görevini üstlenme; kendi çayını iç, sohbetin tadını çıkar. Gece pencereden şehrin ışıklarına bak.",
+   "luckyColor": {
+    "name": "Nane yeşili",
+    "hex": "#98D8B5"
+   },
+   "luckyNumber": 10
+  },
+  {
+   "sign": "akrep",
+   "text": "Köşedeki kafede bir masaya oturup gelip geçenleri izlemek bugün sana tuhaf bir ilham verir. Güneş iletişim ve yakın çevre köşende dolaşırken kısa bir not ya da sesli bir mesaj beklediğinden fazla yankı yapabilir. Kelimelerini seçerken ince ol ama kendini sansürleme. Hafta sonu alışverişine çıkarken komşuna bir şey lazım mı diye sor. Aşkta birlikte bir bulmaca çözmek sandığından romantik.",
+   "luckyColor": {
+    "name": "Erik moru",
+    "hex": "#6B2D5C"
+   },
+   "luckyNumber": 3
+  },
+  {
+   "sign": "yay",
+   "text": "Dolabında hiç giymediğin bir ceket ya da kutusunda bekleyen bir alet bugün gözüne takılabilir; ya kullan ya da ihtiyacı olana ver. Güneş kazanç ve değerler köşende ilerlerken sahip olduklarınla kurduğun ilişkiyi tartıyorsun. Yılbaşı indirimlerine dalmadan önce gerçekten neye ihtiyacın olduğunu yaz. Aşkta pahalı sürprizlerden çok birlikte yoğurduğunuz bir hamur hatırda kalır.",
+   "luckyColor": {
+    "name": "Tarçın",
+    "hex": "#D2691E"
+   },
+   "luckyNumber": 12
+  },
+  {
+   "sign": "oglak",
+   "text": "Aynada gördüğün kişiye bugün biraz daha şefkatle bakabilirsin. Güneş kendi burcunda yol alırken duruşunu ve insanlara kendini nasıl tanıttığını yenileme isteği artıyor. Cumartesiyi işe ayırma; yıllardır ertelediğin bir merakı dene, seramik, tırmanış duvarı ya da bir dans dersi olabilir. Sevdiklerin seni ciddi tavrının dışında görmekten hoşlanır. Bu yaşın sana yakışan tarafını tek cümleyle yazıp cüzdanına koy.",
+   "luckyColor": {
+    "name": "Lacivert",
+    "hex": "#1B2A4A"
+   },
+   "luckyNumber": 8
+  },
+  {
+   "sign": "kova",
+   "text": "Öğlene kadar yorganın altında kalmak bugün tembellik değil, ihtiyaç. Güneş on ikinci evinde, yılın yorgunluğunu sindirdiğin sessiz köşende ilerliyor. Kafandaki kalabalığı susturmak için bin parçalık bir yapboz ya da bir boyama kitabı işe yarar. Kalabalık bir ortamda kendini yabancı hissedersen erken ayrılmaktan çekinme. Aşkta konuşmadan yan yana oturmak, uzun cümlelerden çok şey anlatır.",
+   "luckyColor": {
+    "name": "Gümüş grisi",
+    "hex": "#C0C0C0"
+   },
+   "luckyNumber": 1
+  },
+  {
+   "sign": "balik",
+   "text": "Uzun süredir sadece beğeni attığın bir arkadaşına bugün gerçekten bir şey yaz; buluşmak için cumartesiden iyisi yok. Güneş dostluklar ve gelecek hayaller köşende dolaşırken bir koroya, gönüllü bir gruba ya da hobi kulübüne katılma fikri cazip geliyor. Kalabalıkta kendini kaybetmeden yer al. Aşkta sevgilini arkadaşlarınla tanıştırmanın zamanı gelmiş olabilir.",
+   "luckyColor": {
+    "name": "Su yeşili",
+    "hex": "#66CDAA"
+   },
+   "luckyNumber": 5
+  }
+ ]
+}

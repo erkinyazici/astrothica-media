@@ -1,0 +1,60 @@
+{
+ "dateLabel": "26 Aralık 2026",
+ "coverDate": "26 Aralık 2026 · Cumartesi",
+ "signs": [
+  {
+   "sign": "koc",
+   "text": "Cumartesi olmasına rağmen aklın bir türlü iş yerinden çıkmıyor olabilir. Oğlak'taki Güneş kariyer köşeni aydınlatırken yeni yılda hangi sorumluluğa uzanmak istediğini kendine dürüstçe sor. Cevabı bir kâğıda yazıp buzdolabına as, gerisini pazartesiye bırak. Öğleden sonra bir arkadaşınla langırt ya da bilardo maçı yap; rekabet hırsını masada bırak. Sevgiline bugün patron gibi değil, oyun arkadaşı gibi davran.",
+   "luckyColor": {
+    "name": "Kızıl",
+    "hex": "#B22222"
+   },
+   "luckyNumber": 6
+  },
+  {
+   "sign": "boga",
+   "text": "Hafta sonu sabahı bir vapura ya da trene binip hiç gitmediğin bir semte uzanmak sana iyi gelir. Güneş ufkunu genişleten köşende dolaşırken haritada rastgele bir nokta seçmek bile küçük bir macera sayılır. Yolda dikkatini çeken bir vitrini fotoğrafla, sonra neden orada durduğunu düşün. Aşkta ona eski bir yolculuğundan hiç anlatmadığın küçük bir hikâye anlat.",
+   "luckyColor": {
+    "name": "Zümrüt",
+    "hex": "#50C878"
+   },
+   "luckyNumber": 11
+  },
+  {
+   "sign": "ikizler",
+   "text": "Kimseye söylemediğin küçük bir endişe bugün kulağına fısıldayabilir; onu duymazdan gelmek yerine adını koy. Oğlak'taki Güneş güven, paylaşılan sorumluluklar ve yüzeyin altındaki konularla ilgili sekizinci evini ısıtıyor. Cumartesi kahvaltısında ev arkadaşınla ya da partnerinle yılbaşı masraflarını kalem kalem bölüşmek tatsızlığı önler. Öğleden sonra eski fotoğraflarını ayıklayıp telefonunu hafiflet.",
+   "luckyColor": {
+    "name": "Şeftali",
+    "hex": "#FFCBA4"
+   },
+   "luckyNumber": 4
+  },
+  {
+   "sign": "yengec",
+   "text": "Yanındaki kişiyle aynı battaniyenin altında film seçmek bugün uzun bir pazarlığa dönüşebilir; gülerek çöz. Kendi burcundaki dolunayın yarattığı dalgalanma iki gündür yatışıyor ve artık karşındakini daha net duyabiliyorsun. Güneş evliliği, ortaklıkları ve yakın dostlukları masaya koyuyor. Uzun zamandır görmediğin bir çiftle kahve içmeye çık. Bir anlaşmazlıkta haklı çıkmak yerine yakın kalmayı seç.",
+   "luckyColor": {
+    "name": "Buz mavisi",
+    "hex": "#A5D8E6"
+   },
+   "luckyNumber": 9
+  },
+  {
+   "sign": "aslan",
+   "text": "Mutfak çekmecesini boşaltmak ya da kışlıkları elden geçirmek bugün sana beklemediğin bir tatmin verebilir. Güneş günlük işler ve alışkanlıklar köşende yürürken düzeni bir ceza gibi değil, kendine gösterdiğin bir özen gibi düşün. Cumartesi için yalnızca tek bir iş ve tek bir keyif belirle. Evcil bir dostun varsa onunla oyuna fazladan zaman ayır. Sevgiline küçük bir yardım teklif etmek gönlünü kazanır.",
+   "luckyColor": {
+    "name": "Turuncu",
+    "hex": "#FF8C00"
+   },
+   "luckyNumber": 2
+  },
+  {
+   "sign": "basak",
+   "text": "Kendini çocuk gibi şımartmaya bugün tam izin var: buz pateni, lunapark ya da saçma bir kutu oyunu. Güneş flört ve yaratıcılık köşende ilerlerken kusursuz olmasını beklemeden bir şey üretmenin tadına var. Bekârsan bir arkadaşının tanıştırmak istediği kişiye bir şans ver. İlişkin varsa ilk buluşmanızın geçtiği mekâna geri dönün. Gün boyu yapılacaklar listene hiç bakmamak da bir başarı sayılır.",
+   "luckyColor": {
+    "name": "Kum beji",
+    "hex": "#D8C3A5"
+   },
+   "luckyNumber": 7
+  }
+ ]
+}
