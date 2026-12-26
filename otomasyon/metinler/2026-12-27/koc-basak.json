@@ -1,0 +1,60 @@
+{
+ "dateLabel": "27 Aralık 2026",
+ "coverDate": "27 Aralık 2026 · Pazar",
+ "signs": [
+  {
+   "sign": "koc",
+   "text": "Pazar sabahı telefonuna düşen bir iş bildirimi içindeki hırsı uyandırabilir, ama cevabı yarına saklamak sana bir şey kaybettirmez. Oğlak'taki Güneş yeni yılda nerede durmak istediğini soruyor; basamakları düşünürken kendi temponu unutma. Öğleden sonra sevdiğin biriyle uzun bir yürüyüşe çık, adımların kafandaki planı toparlar. Aşkta dümeni bir günlüğüne ona bırak, seçtiği rota hoşuna gidebilir.",
+   "luckyColor": {
+    "name": "Yakut",
+    "hex": "#9B111E"
+   },
+   "luckyNumber": 5
+  },
+  {
+   "sign": "boga",
+   "text": "Rafta tozlanan bir kitabın ilk sayfalarını açmak için bugün harika bir bahanen var: pazar. Güneş öğrenme ve yeni bakış açıları köşende dururken bir belgesel, bir podcast ya da hiç denemediğin bir tarif zihnini tazeler. Yeni yılda görmek istediğin şehri seçip bilet fiyatlarına göz at; karar vermek zorunda değilsin. Aşkta ona yeni bir kelime öğret ya da ondan bir şey öğren; bu küçük alışveriş bağınızı tazeler.",
+   "luckyColor": {
+    "name": "Çam yeşili",
+    "hex": "#01796F"
+   },
+   "luckyNumber": 8
+  },
+  {
+   "sign": "ikizler",
+   "text": "Derin bir sohbet bugün sana yüzeydeki on sohbetten daha iyi gelir. Güneş güven ve paylaşılan meseleler köşeni ısıtırken birine gerçekten ne hissettiğini anlatmak cesaret ister, ama karşılığı sıcak olur. Yılbaşı alışverişi için ortak bir bütçe çıkarmayı öğleden önce hallet. Öğleden sonra yarım saatlik bir uyku, hafta boyu biriken yorgunluğu alır. Gece ona bir soru sor ve cevabın tamamını bekle.",
+   "luckyColor": {
+    "name": "Vanilya",
+    "hex": "#F3E5AB"
+   },
+   "luckyNumber": 10
+  },
+  {
+   "sign": "yengec",
+   "text": "Sevdiğin kişinin bir cümlesini bugün sonuna kadar dinlemek, aylardır süren küçük bir inadı çözebilir. Güneş ortaklık köşende dururken aranızdaki dengeyi sakin kafayla tartıyorsun. Dolunayın ardından duyguların durulmuş; bu yüzden vereceğin kararlar da daha sağlam. Pazar kahvaltısını birlikte hazırlayın, biri yumurtayı, öbürü çayı üstlensin. Akşamüstü pencere önünde birer fincan salep için.",
+   "luckyColor": {
+    "name": "Sedef",
+    "hex": "#F0EAD6"
+   },
+   "luckyNumber": 1
+  },
+  {
+   "sign": "aslan",
+   "text": "Pazartesiye hazırlık yapmak bugün sana sandığından keyifli gelebilir. Güneş günlük düzen köşende ilerlerken yarının kıyafetini seçmek, çantanı toplamak ya da takvimine üç önemli işi yazmak içini rahatlatır. Yılın son haftasının temposuna böyle hazırlıklı girersin. Buzdolabını haftaya hazırlayan kısa bir market turu da bu hissi tamamlar. Sevdiğin kişiye ufak bir iyilik yap ve bunun lafını hiç etme.",
+   "luckyColor": {
+    "name": "Kayısı",
+    "hex": "#F7A35C"
+   },
+   "luckyNumber": 4
+  },
+  {
+   "sign": "basak",
+   "text": "Mutfakta un, şeker ve biraz cesaretle bugün güzel bir kek çıkarabilirsin; tarifin dışına çıkmaktan korkma. Güneş keyif ve yaratıcılık köşende yürürken eğlenceyi planlamak yerine akışına bırak. Bir sevgilin varsa ona el yapımı küçük bir yılbaşı süsü hazırla. Bekârsan bir arkadaş grubunun pazar buluşmasına katıl, sohbet seni beklemediğin birine götürebilir. Hatasız olmak zorunda değilsin, sadece oyna.",
+   "luckyColor": {
+    "name": "Karamel",
+    "hex": "#AF6F2E"
+   },
+   "luckyNumber": 3
+  }
+ ]
+}
