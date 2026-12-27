@@ -1,0 +1,60 @@
+{
+ "dateLabel": "28 Aralık 2026",
+ "coverDate": "28 Aralık 2026 · Pazartesi",
+ "signs": [
+  {
+   "sign": "terazi",
+   "text": "Haftaya evden başlamak bugün sana dışarıdaki her koşturmacadan daha çok güç verir. Güneş yuva köşende ilerlerken sabah kahveni pencere kenarında, acele etmeden içmek günün tonunu belirler. İşte sınırlarını koru; mesai bittiğinde bilgisayarı kapatmak senin hakkın. Ailenden biri yılbaşı planını sorarsa söz vermeden önce kendi isteğini dinle. Eve dönerken kendine bir mum al.",
+   "luckyColor": {
+    "name": "Şakayık",
+    "hex": "#E7A1B0"
+   },
+   "luckyNumber": 4
+  },
+  {
+   "sign": "akrep",
+   "text": "Kısa ve net yazılmış bir mesaj bugün uzun bir toplantının çözemediğini çözebilir. Güneş iletişim köşende ilerlerken yılın son haftasında yarım kalan yazışmaları kapatmak zihnini hafifletir. Öğle arasında bir kitapçıya uğrayıp rastgele bir sayfa aç, gözüne takılan cümleyi not al. Bir kardeşin ya da komşun senden küçük bir yardım isterse geri çevirme. Aşkta bugün kıskançlık yerine merakını konuştur.",
+   "luckyColor": {
+    "name": "Patlıcan moru",
+    "hex": "#5B2C4F"
+   },
+   "luckyNumber": 9
+  },
+  {
+   "sign": "yay",
+   "text": "Yeni yıla girerken neyi gerçekten değerli bulduğunu bugün kendine sormanın tam sırası. Güneş kazanç köşende ilerlerken bir işin ücreti konuşulduğunda kısık sesle değil, net bir rakamla cevap ver. Evde kullanmadığın bir eşyayı ikinci el ilanına koymak hem yer hem keyif açar. Gün biterken masanı toparlayıp en sevdiğin albümü baştan sona dinle. Aşkta onun için ayırdığın zaman, alacağın hediyeden daha kıymetli.",
+   "luckyColor": {
+    "name": "Mor salkım",
+    "hex": "#C9A0DC"
+   },
+   "luckyNumber": 2
+  },
+  {
+   "sign": "oglak",
+   "text": "Bu yıl en çok neyle gurur duyduğunu yeni haftaya başlarken kendine sor; cevap seni şaşırtabilir. Burcundaki Güneş seni görünür kılarken işte fikrini ilk söyleyen kişi olmaktan çekinme. Kıyafetine eklediğin canlı renkli bir atkı bile havanı değiştirir. Biri seni övdüğünde lafı geçiştirmeden teşekkür et. Aşkta bugün kendi isteklerini de masaya koy, hep dinleyen olma.",
+   "luckyColor": {
+    "name": "Füme",
+    "hex": "#4F5458"
+   },
+   "luckyNumber": 12
+  },
+  {
+   "sign": "kova",
+   "text": "Kulaklığını takıp tek başına çalışmak bugün verimini ikiye katlayabilir. Güneş'in yılın bu döneminde içe dönük, gizli köşende yürümesi dinlenmeyi bir ihtiyaç hâline getiriyor. Herkese yetişmeye çalışma; önceliğin olan iki işi seç, gerisini nazikçe ertele. Öğleden sonra eski bir anı aklına düşerse onu yargılamadan izle, sonra bırak gitsin. Aşkta onun yanında rol yapmadan, olduğun gibi durmak yeter.",
+   "luckyColor": {
+    "name": "Çelik mavisi",
+    "hex": "#4682B4"
+   },
+   "luckyNumber": 5
+  },
+  {
+   "sign": "balik",
+   "text": "Telefonuna düşen eski yılbaşı fotoğrafları bugün yüzünde bir gülümseme bırakabilir. Güneş dostluklar köşende ilerlerken bir arkadaşının yeni yıl için kurduğu hayale destek olmak sana da ilham verir. İşte ekip olarak çalışmak tek başına koşturmaktan çok daha verimli; yardım istemekten çekinme. Öğle arasında uzun süredir görmediğin biriyle sesli konuş. Aşkta ortak bir hedef belirlemek bağınızı güçlendirir.",
+   "luckyColor": {
+    "name": "Deniz yeşili",
+    "hex": "#2E8B57"
+   },
+   "luckyNumber": 10
+  }
+ ]
+}

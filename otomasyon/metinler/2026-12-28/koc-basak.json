@@ -1,0 +1,60 @@
+{
+ "dateLabel": "28 Aralık 2026",
+ "coverDate": "28 Aralık 2026 · Pazartesi",
+ "signs": [
+  {
+   "sign": "koc",
+   "text": "Yılın son pazartesisinde ofiste herkesin aklı tatilde olabilir, ama sen bu sakinliği kendi lehine çevirebilirsin. Oğlak'taki Güneş kariyer köşenin tepesinde dururken yöneticine ya da bir müşterine kısa ve net bir yıl sonu notu yazmak akılda kalır. Öğle arasında masada yarışır gibi değil, sohbet eder gibi otur. Aşkta bugün onun gününü sormak, kendi koşturmacanı anlatmaktan daha çok yakınlaştırır.",
+   "luckyColor": {
+    "name": "Kızılcık",
+    "hex": "#9E1B32"
+   },
+   "luckyNumber": 7
+  },
+  {
+   "sign": "boga",
+   "text": "Haritada parmağınla gezdiğin bir rota bugün tatlı bir hayale dönüşebilir. Güneş öğrenme ve uzak ufuklar köşende ilerlerken yeni yılda öğrenmek istediğin bir dili ya da beceriyi seçmek için güzel bir pazartesi. İşte başka bir şehirden gelen bir e-posta sana yeni bir kapı aralayabilir. Öğle yemeğinde alışık olmadığın bir mutfaktan sipariş ver. Aşkta onun fikrine itiraz etmeden önce merakla dinle.",
+   "luckyColor": {
+    "name": "Avokado",
+    "hex": "#568203"
+   },
+   "luckyNumber": 3
+  },
+  {
+   "sign": "ikizler",
+   "text": "Abonelikler, ortak hesaplar ya da kart ekstresi bugün sıkıcı görünse de onlara göz atmak içini ferahlatır. Güneş'in Oğlak'taki yürüyüşü, başkalarıyla neleri paylaştığını ve neleri tek başına taşıdığını gösteriyor. Bir iş arkadaşın sana içini dökerse duyduklarını kendine sakla. Dolunaydan beri küçülen Ay gerginliği yavaşça indiriyor. Gece partnerine bugünün en tuhaf anını anlat; birlikte gülmek iyi gelir.",
+   "luckyColor": {
+    "name": "Saman sarısı",
+    "hex": "#E4D96F"
+   },
+   "luckyNumber": 11
+  },
+  {
+   "sign": "yengec",
+   "text": "Birlikte çalıştığın kişiyle bugün yılın son haftasının iş bölümünü yapmak ikinizin de yükünü hafifletir. Yakın ilişkiler bu ay en çok emek istediğin alan; karşındakinin ne istediğini tahmin etmek yerine açıkça sor. Dolunayın üzerinden dört gün geçti; duygular yerine oturdukça söyleyeceklerin de netleşiyor. Öğleden sonra bir dostun ansızın uğrarsa demliği tazele. Aşkta bu hafta küçük bir söz ver ve onu tut.",
+   "luckyColor": {
+    "name": "Fildişi",
+    "hex": "#FFFFF0"
+   },
+   "luckyNumber": 8
+  },
+  {
+   "sign": "aslan",
+   "text": "Alarmı ertelemeden kalkmak bu sabah sana gizli bir zafer gibi gelebilir. Güneş iş ve gündelik düzen köşende ilerlerken masandaki kâğıt yığınını üçe ayır: bugün, bu hafta, yeni yıl. Bir iş arkadaşının emeğini herkesin önünde takdir etmek ekibin havasını değiştirir. Öğle arasında on dakikalık bir yürüyüş kafanı tazeler. Aşkta gösterişli sözler yerine onun bir işini sessizce üstlen.",
+   "luckyColor": {
+    "name": "Güneş sarısı",
+    "hex": "#FFC72C"
+   },
+   "luckyNumber": 1
+  },
+  {
+   "sign": "basak",
+   "text": "İçindeki çocuk bugün toplantıların arasından bile kafasını uzatabilir; ona biraz alan aç. Güneş eğlence ve yaratıcılık köşende dolaşırken sunumuna küçük bir çizim, e-postana sıcak bir espri eklemek işini renklendirir. Bekârsan mesajlaştığın kişiye bir sesli arama teklif et. İlişkin varsa yılbaşı gecesi için küçük bir sürpriz düşün ama planı fazla büyütme. Mükemmeliyetçiliğini bugün çekmeceye kaldır.",
+   "luckyColor": {
+    "name": "Kestane",
+    "hex": "#954535"
+   },
+   "luckyNumber": 6
+  }
+ ]
+}
