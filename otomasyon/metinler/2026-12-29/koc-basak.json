@@ -1,0 +1,60 @@
+{
+ "dateLabel": "29 Aralık 2026",
+ "coverDate": "29 Aralık 2026 · Salı",
+ "signs": [
+  {
+   "sign": "koc",
+   "text": "Sana yıllar önce işin inceliklerini öğreten birine bugün kısa bir teşekkür mesajı göndermek, beklemediğin bir kapıyı aralayabilir. Güneş meslek hayatını temsil eden onuncu evinde yürürken eski bir ustanın tek cümlelik tavsiyesi yeni yılın planını netleştirir. Salı öğleden sonrası, toplantıda sessiz kalan bir çalışma arkadaşına söz ver. Gün biterken sevdiğin kişiye ocak için kurduğun iş hayalini anlat.",
+   "luckyColor": {
+    "name": "Gelincik",
+    "hex": "#E34234"
+   },
+   "luckyNumber": 4
+  },
+  {
+   "sign": "boga",
+   "text": "Merak ettiğin ama hep sonraya bıraktığın üç soruyu bugün bir kâğıda yaz ve yanında taşı. Güneş inançlarını ve dünyaya bakışını yöneten dokuzuncu evinde ilerlerken senden farklı kuşaktan biriyle yapacağın sohbet bu sorulardan birini cevaplayabilir. İşte alışık olmadığın bir yöntemi denemeyi teklif et; ekip ilk anda şaşırsa da sonucu sever. Gece partnerinle henüz birlikte yapmadığınız şeylerin listesini çıkarın.",
+   "luckyColor": {
+    "name": "Fesleğen",
+    "hex": "#4E8A3A"
+   },
+   "luckyNumber": 10
+  },
+  {
+   "sign": "ikizler",
+   "text": "Telefonundaki şifreleri ve konumunu kimlerle paylaştığını bugün gözden geçirmek sandığından fazla içini rahatlatır. Güneş güvenle ve görünmeyen bağlarla ilgili sekizinci evinde ilerlerken kime ne kadar açıldığını tartıyorsun. Bir iş arkadaşın sana bir sırrını emanet ederse onu taşıyıp taşıyamayacağını önceden düşün. Yarım bıraktığınız ciddi bir konuyu akşam yemeğinden sonra, telefonlar kapalıyken açın.",
+   "luckyColor": {
+    "name": "Mısır sarısı",
+    "hex": "#F2D74E"
+   },
+   "luckyNumber": 7
+  },
+  {
+   "sign": "yengec",
+   "text": "Yılbaşı gecesini kimin ailesiyle, hangi evde geçireceğinize dair son karar bugün masaya gelebilir. Güneş karşılıklı ilişkiler köşende dururken iki tarafın da bir isteğini koruyan orta yolu bulmak senin elinde. İşte bir müşteriyle ya da ortağınla konuşurken önce onun ne kazanacağını anlat, sonra kendi şartını söyle. Salı akşamı sevdiğin kişiye bu yıl en çok neyine güvendiğini anlatmayı ihmal etme.",
+   "luckyColor": {
+    "name": "Opal",
+    "hex": "#A8C3BC"
+   },
+   "luckyNumber": 2
+  },
+  {
+   "sign": "aslan",
+   "text": "Sandalyenin yüksekliğini, ekranın açısını ve masa lambanı bugün yeniden ayarlamak, gün boyu omuzlarında taşıdığın gerginliği azaltabilir. Güneş gündelik çalışma düzenini yöneten altıncı evinde ilerlerken küçük ayarlar büyük rahatlık getiriyor. Yılın son salısında yarım kalan bir görevi bir iş arkadaşınla takas etmeyi öner; ikiniz de taze gözle bakarsınız. Yatmadan önce sevgilinle yarının planını iki dakikada konuşun.",
+   "luckyColor": {
+    "name": "Altın varak",
+    "hex": "#D4AF37"
+   },
+   "luckyNumber": 9
+  },
+  {
+   "sign": "basak",
+   "text": "Bugün telefonunun kamerasıyla yalnızca seni gülümseten şeyleri fotoğrafla; günün sonunda bakınca kendi neşeni yeniden tanıyacaksın. Güneş aşkı, oyunu ve yaratıcı ifadeyi yöneten beşinci evinde ilerlerken ciddiyetini biraz gevşetmek sana yakışıyor. Raporunu kuru rakamlar yerine küçük bir hikâyeyle sunmayı dene. Hoşlandığın kişiye sıradan bir iltifat yerine onda fark ettiğin minik bir ayrıntıyı söyle.",
+   "luckyColor": {
+    "name": "Meşe",
+    "hex": "#806517"
+   },
+   "luckyNumber": 12
+  }
+ ]
+}
