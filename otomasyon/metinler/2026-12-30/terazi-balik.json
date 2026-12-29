@@ -1,0 +1,60 @@
+{
+ "dateLabel": "30 Aralık 2026",
+ "coverDate": "30 Aralık 2026 · Çarşamba",
+ "signs": [
+  {
+   "sign": "terazi",
+   "text": "Misafir yatağının çarşafını değiştirmek, kapının önüne yeni bir paspas koymak: evine bugün küçük bir karşılama hazırlığı yapabilirsin. Güneş Oğlak'tan yuvanı ve aileni anlatan dördüncü evini aydınlatırken yarınki sofranın yeri, saati ve menüsü senin elinde şekilleniyor. Hepsini tek başına üstlenme; herkese birer görev dağıt. Yolda fırına uğrayıp evdekilerin en sevdiği tatlıyı seç.",
+   "luckyColor": {
+    "name": "Mercan pembesi",
+    "hex": "#F88379"
+   },
+   "luckyNumber": 2
+  },
+  {
+   "sign": "akrep",
+   "text": "Komşunun kapısını çalıp yarın gece için bir şeye ihtiyacı olup olmadığını sormak bugün apartmanda küçük bir sıcaklık yaratabilir. Güneş Oğlak'ta, iletişim ve yakın çevre evinde dururken kısa yollar ve ayaküstü sohbetler günün en canlı anları olur. İşte uzun bir e-postayı üç maddeye indir; herkes daha hızlı anlar. Aşkta ona bir şarkı gönder ve neden onu seçtiğini tek kelimeyle söyle.",
+   "luckyColor": {
+    "name": "Bordo",
+    "hex": "#800020"
+   },
+   "luckyNumber": 12
+  },
+  {
+   "sign": "yay",
+   "text": "Sepetine attığın yılbaşı alışverişini kasaya gitmeden bir kez daha gözden geçir; bir iki parçayı rafa geri bırakmak içini rahatlatabilir. Güneş'in Oğlak'ta, kazancını ve değerlerini anlatan ikinci evinde olması bütçeni sakin bir gözle tartmanı istiyor. Bir becerinin karşılığını konuşmaktan çekinme. Unutulmuş bir aboneliği iptal etmek tatlı bir zafer olur. Aşkta pahalı bir hediye değil, emek verilmiş bir not kalbini kazanır.",
+   "luckyColor": {
+    "name": "Petrol mavisi",
+    "hex": "#216477"
+   },
+   "luckyNumber": 4
+  },
+  {
+   "sign": "oglak",
+   "text": "Sabahın ilk saatlerinde yarına kalan ne varsa halledersen günün geri kalanı tamamen sana kalır. Güneş hâlâ senin burcunda ve doğum günü mevsimindesin; bugün gelen bir davete bahane uydurmadan evet de. İşte sözünün dinlendiği bir gün, kısa konuş ama net ol. Yeni bir ajanda açıp ilk sayfasına yalnızca adını ve 2027 yaz. Aşkta sana duygunu sorduğunda cevabı yarım bırakma.",
+   "luckyColor": {
+    "name": "Antrasit",
+    "hex": "#383E42"
+   },
+   "luckyNumber": 6
+  },
+  {
+   "sign": "kova",
+   "text": "Bildirimleri birkaç saatliğine sessize almak bugün sana herhangi bir tatilden daha iyi gelebilir. Güneş Oğlak'tan on ikinci evini, yani dinlenmeyi ve içe dönmeyi yöneten tarafını aydınlatıyor; yılın son yorgunluğunu bırakmak için güzel bir zaman. İşte bitmemiş bir dosyayı sessizce tamamla. Akşam yürüyüşünde gökyüzüne bakıp bu yılın sana öğrettiği tek şeyi düşün. Aşkta sessizliği paylaşmak yeter.",
+   "luckyColor": {
+    "name": "İndigo",
+    "hex": "#4B0082"
+   },
+   "luckyNumber": 10
+  },
+  {
+   "sign": "balik",
+   "text": "Uzaktaki bir dostunla bugün görüntülü konuşup yarın gece birlikte geri sayım yapmanın bir yolunu bulabilirsiniz. Güneş Oğlak'ta, umutlarını ve topluluklarını anlatan on birinci evindeyken çevrendeki insanlar sana yeni yıl için ilham veriyor. Toplantıda bir ekip arkadaşının fikrini sahiplenip desteklemek takımın moralini yükseltir. Aşkta arkadaşlarınla tanıştırmak istediğin biri varsa onu da davet et.",
+   "luckyColor": {
+    "name": "Lagün",
+    "hex": "#4FA3A5"
+   },
+   "luckyNumber": 7
+  }
+ ]
+}
