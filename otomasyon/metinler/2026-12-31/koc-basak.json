@@ -1,0 +1,60 @@
+{
+ "dateLabel": "31 Aralık 2026",
+ "coverDate": "31 Aralık 2026 · Perşembe",
+ "signs": [
+  {
+   "sign": "koc",
+   "text": "Perşembe sabahı gelen bir onay e-postası, bu yıl verdiğin emeğin fark edildiğini sessizce hatırlatabilir. Güneş Oğlak'ta, adını ve itibarını taşıyan onuncu evinde ilerlerken iş dünyasında bıraktığın izi tartmak için iyi bir gün. Mesaiden çıkmadan önce sana destek olan birine yeni yıl dileğini yüz yüze ilet. Gece kalabalığın içinde kendini anlatmaya uğraşma; dans pistinde yerini kendiliğinden bulursun.",
+   "luckyColor": {
+    "name": "Karmin",
+    "hex": "#960018"
+   },
+   "luckyNumber": 5
+  },
+  {
+   "sign": "boga",
+   "text": "Pasaportunun son kullanma tarihine bir göz at; 2027'nin ilk aylarında seni bekleyen bir yolculuk fikri bugün aklına takılabilir. Güneş'in uzak yerleri ve öğrenmeyi anlatan dokuzuncu evinden geçmesi merakını canlı tutuyor. Yabancı dilde gelen bir tebriğe kendi cümlelerinle cevap ver. Gece dünyanın başka bir köşesinden bir tarif denemek sofraya hikâye katar. Sevdiğinle birlikte öğrenmek istediğiniz bir şeyi seçin.",
+   "luckyColor": {
+    "name": "Adaçayı",
+    "hex": "#9CAF88"
+   },
+   "luckyNumber": 8
+  },
+  {
+   "sign": "ikizler",
+   "text": "Eski yıla dair içinde kalan bir kırgınlığı bugün sessizce affetmek, gece kadeh kaldırırken omuzlarını hafifletebilir. Güneş Oğlak'ta, dönüşümü ve derin bağları anlatan sekizinci evinde dolaşırken yüzeysel sohbetler sana yetmeyebilir. Kalabalıkta biriyle bir köşeye çekilip içten konuşmak gecenin en güzel anı olabilir. İş tarafında bir sözleşme yenilemesi gündeme gelirse acele etme. Yeni yıl dileğini kendine sakla.",
+   "luckyColor": {
+    "name": "Limon sarısı",
+    "hex": "#FFF44F"
+   },
+   "luckyNumber": 2
+  },
+  {
+   "sign": "yengec",
+   "text": "Bu yıl seni en çok kim anladı? Bugün o kişiye bunu söylemek için uzun bir mektup gerekmez, iki samimi cümle yeter. Güneş ortaklıkları ve karşındaki insanları anlatan yedinci evinde ilerlerken ilişkilerdeki denge en çok ilgilendiğin konu. Gece sofrada yanına kimin oturacağını şansa bırak; beklenmedik bir sohbet seni şaşırtabilir. İşte bir ortaklık teklifi gelirse ocak ortasına kadar düşünmeye hakkın var.",
+   "luckyColor": {
+    "name": "İnci beyazı",
+    "hex": "#F0EAD6"
+   },
+   "luckyNumber": 12
+  },
+  {
+   "sign": "aslan",
+   "text": "Yeni yılın ilk sabahını kolaylaştırmak istiyorsan bugün mutfağı derleyip toplamak yarın sana büyük bir rahatlık sağlar. Bu hafta Güneş'in ışığı iş temposunu ve kendine gösterdiğin özeni anlatan altıncı evine düşüyor; bugün kendine bir mola sözü ver. Mesai saatinde ekibe kahve ısmarlamak yılın en tatlı kapanışı olabilir. Gece sahnede olmak istersin, ama asıl ışıltın birinin hikâyesini dikkatle dinlerken ortaya çıkar.",
+   "luckyColor": {
+    "name": "Bakır",
+    "hex": "#B87333"
+   },
+   "luckyNumber": 10
+  },
+  {
+   "sign": "basak",
+   "text": "Dans etmek, kahkaha atmak ve biraz da saçmalamak için bu gece kendine izin ver; kusursuz bir plan yapmak zorunda değilsin. Güneş oyunu, flörtü ve yaratıcılığı anlatan beşinci evinde dolaşırken içindeki neşe dışarı çıkmak istiyor. Gün içinde sevdiklerine elle çizdiğin bir tebrik göndermek sıradan mesajlardan çok daha akılda kalır. Bekârsan saat on ikiyi vurduğunda yanında duran kişiye gülümse.",
+   "luckyColor": {
+    "name": "Toprak",
+    "hex": "#8B5A2B"
+   },
+   "luckyNumber": 4
+  }
+ ]
+}
