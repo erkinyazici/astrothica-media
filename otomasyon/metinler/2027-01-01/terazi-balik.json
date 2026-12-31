@@ -1,0 +1,60 @@
+{
+ "dateLabel": "1 Ocak 2027",
+ "coverDate": "1 Ocak 2027 · Cuma",
+ "signs": [
+  {
+   "sign": "terazi",
+   "text": "Yılbaşı sofrasından artanlarla hazırlanacak geç bir kahvaltı, evdeki herkesi pijamalarıyla aynı masaya toplayabilir. Dördüncü evindeki Güneş köklerini, aileni ve kendini güvende hissettiğin alanı öne çıkarıyor. Evin bir köşesini yeni yıla göre yeniden düzenlemek içini ferahlatır. Büyüklerinden birini arayıp yeni yılını kutlamak onu çok sevindirir. Gece mahallenin ışıklarına bakarken bu evde biriktirdiğin güzel anları say.",
+   "luckyColor": {
+    "name": "Manolya",
+    "hex": "#F4E1E6"
+   },
+   "luckyNumber": 2
+  },
+  {
+   "sign": "akrep",
+   "text": "Sabah açtığında mesaj kutunu dolduran tebrikleri tek tek okumak, kimin seni gerçekten düşündüğünü hatırlatabilir. Üçüncü evini ısıtan Güneş sözlerin, yakın çevrenin ve kısa yolların önemini artırıyor. Bu yıl daha sık görüşmek istediğin birine bugün bir buluşma tarihi öner. Gün batarken mahallede bir tur atmak tatil sessizliğini sevdirir. Sevgiline söyleyemediğin bir şeyi bugün kısa ve yumuşak bir cümleyle dile getir.",
+   "luckyColor": {
+    "name": "Mürdüm",
+    "hex": "#701C45"
+   },
+   "luckyNumber": 10
+  },
+  {
+   "sign": "yay",
+   "text": "Tatil gününde alışveriş sitelerinde gezinmek cazip gelebilir, ama yeni yılın ilk harcamasını sana gerçekten keyif verecek bir şeye ayır. İkinci evindeki Güneş değer verdiğin şeyleri ve kendine duyduğun güveni tartmanı istiyor. Bu yıl biriktirmek istediğin bir amaç için kumbaraya ilk bozukluğu at. Örgü ya da boyama gibi bir uğraş öğleden sonranı keyifle doldurur. Sevdiğine küçük ama anlamlı bir not bırak.",
+   "luckyColor": {
+    "name": "Kobalt mavisi",
+    "hex": "#0047AB"
+   },
+   "luckyNumber": 5
+  },
+  {
+   "sign": "oglak",
+   "text": "Takvimin ilk yaprağını koparırken bu yıl kim olmak istediğini düşünmek için en doğru yerdesin. Güneş hâlâ senin burcunda ve bu, kendi isteklerini başkalarınınkinin önüne koyman için yeşil ışık. Tatilin tadını çıkarırken bir yandan küçük bir kişisel hedef belirle. Akşam yemeğinde sevdiklerine kendi planından bahsetmek seni heyecanlandırır. İlk adımı atmak bu kez sana yakışır.",
+   "luckyColor": {
+    "name": "Ceviz",
+    "hex": "#5C4033"
+   },
+   "luckyNumber": 12
+  },
+  {
+   "sign": "kova",
+   "text": "Herkes yeni yıl planlarını paylaşırken senin içinden yalnızca dinlenmek geliyorsa buna izin ver. On ikinci evindeki Güneş, görünmeyen yorgunlukları fark edip bırakman için sana sessiz bir alan açıyor. Bugün rüyalarını bir deftere not etmek ilginç ipuçları verebilir. Akşamüstü tek başına çay demlemek bile bir tören gibi gelir. Sevdiğin kişi bu sessizliği anlayacaktır.",
+   "luckyColor": {
+    "name": "Camgöbeği",
+    "hex": "#00B7EB"
+   },
+   "luckyNumber": 3
+  },
+  {
+   "sign": "balik",
+   "text": "Dün geceden kalan fotoğrafları arkadaşlarınla paylaşırken birden yeni yıl için ortak bir plan doğabilir. On birinci evindeki Güneş dostluklarını, toplulukları ve geleceğe dair umutlarını canlandırıyor. Bu yıl bir kulübe, bir koroya ya da gönüllü bir gruba katılma fikrini ciddiye al. Akşam evde küçük bir film gecesi düzenlemek herkesi güldürür. Aşkta sevdiğin kişiyi hayallerine ortak et.",
+   "luckyColor": {
+    "name": "Leylak",
+    "hex": "#C8A2C8"
+   },
+   "luckyNumber": 8
+  }
+ ]
+}

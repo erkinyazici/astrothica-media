@@ -1,0 +1,60 @@
+{
+ "dateLabel": "1 Ocak 2027",
+ "coverDate": "1 Ocak 2027 · Cuma",
+ "signs": [
+  {
+   "sign": "koc",
+   "text": "Öğlene kadar uyumak serbest, ama yılın ilk gününde kariyerine dair tek bir niyeti küçük bir kâğıda yazmak sana iyi gelir. Oğlak'taki Güneş tepe noktanı, yani hedeflerini ve toplumdaki yerini aydınlatıyor. Bugün tatil, iş e-postalarını açma; fikri sadece kâğıtta büyüt. Akşamüstü ailenden birine bu yılki planını anlatırsan alacağın tepki cesaretini artırır. Sevgiline bu yıl neyi başarmak istediğini sor.",
+   "luckyColor": {
+    "name": "Nar çiçeği",
+    "hex": "#E0474C"
+   },
+   "luckyNumber": 9
+  },
+  {
+   "sign": "boga",
+   "text": "Yeni yılın ilk kahvaltısında masaya bir dünya atlası koymak, 2027 için tatlı bir hayal kurdurabilir. Dokuzuncu evinden geçen Güneş seni ufkunu genişleten şeylere yöneltiyor. Bu yıl öğrenmek istediğin bir beceriyi seç ve ilk dersin tarihini takvime işle. İkindi yürüyüşünde daha önce hiç girmediğin bir sokağa sap, küçük bir keşif bile keyfini yerine getirir. Akşam sevdiğin kişiye bu yıl hangi şehri birlikte göreceğinizi sor.",
+   "luckyColor": {
+    "name": "Çay yeşili",
+    "hex": "#B5D6A7"
+   },
+   "luckyNumber": 4
+  },
+  {
+   "sign": "ikizler",
+   "text": "Gece geç yattıysan güne yavaş başla; yastığının yanında biraz daha kalmak bugün suçluluk değil keyif vermeli. Sekizinci evindeki Güneş paylaştığın şeyleri, güveni ve yakınlığı öne çıkarıyor. Aynı battaniyenin altında izlenen bir film, bugün uzun sohbetlerden çok daha fazla yakınlaştırır. Ortak bir bütçe konusu açılırsa hafta başını bekle. Bırakmak istediğin eski bir alışkanlığın adını bugün koy.",
+   "luckyColor": {
+    "name": "Polen sarısı",
+    "hex": "#F2C84B"
+   },
+   "luckyNumber": 11
+  },
+  {
+   "sign": "yengec",
+   "text": "Kahvaltıyı hazırlarken partnerine ya da yakın bir dostuna bu yıl ondan ne öğrendiğini söylemek, 2027'ye sıcak bir başlangıç olur. Karşı burcun Oğlak'tan geçen Güneş, ilişkilerinde karşılıklı emeği görünür kılıyor. Öğle saatlerinde birlikte yapacağınız ufak bir iş, mesela çiçekleri sulamak bile hoş bir ritüele dönüşür. İş ortaklıklarında bugün söz verme, dinle. Günün sürprizi bir telefonla gelebilir.",
+   "luckyColor": {
+    "name": "Ay taşı",
+    "hex": "#C9D6DF"
+   },
+   "luckyNumber": 6
+  },
+  {
+   "sign": "aslan",
+   "text": "Dünkü kutlamanın dağınıklığına bakıp iç çekme; bir müzik aç ve ortalığı toplamayı küçük bir oyuna çevir. Altıncı evini aydınlatan Güneş günlük düzenine, iş temposuna ve kendine ayırdığın bakım saatlerine dikkat çekiyor. Bu yıl sürdürmek istediğin tek bir alışkanlığı seç, listeyi kalabalıklaştırma. Kısa bir yürüyüş için ayakkabılarını kapının önüne şimdiden koy. Akşam koltukta tembellik etmek senin de hakkın.",
+   "luckyColor": {
+    "name": "Kehribar",
+    "hex": "#FFBF00"
+   },
+   "luckyNumber": 1
+  },
+  {
+   "sign": "basak",
+   "text": "Boş bir tuval gibi duran bu ilk günde elinde bir kalem, bir fırça ya da bir mutfak önlüğü varsa yaratıcılığına serbest alan aç. Beşinci evinden geçen Güneş flörtü, hobileri ve çocuksu sevinçleri canlandırıyor. Öğle yemeğinden sonra bir kutu oyunu çıkarmak evdekileri tek masada toplar. Bekârsan bir arkadaşının düzenlediği küçük buluşmaya hayır deme. Gülmek bugün senin için en güzel süs.",
+   "luckyColor": {
+    "name": "Yulaf",
+    "hex": "#D8C8A8"
+   },
+   "luckyNumber": 7
+  }
+ ]
+}
