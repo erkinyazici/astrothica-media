@@ -1,0 +1,60 @@
+{
+ "dateLabel": "2 Ocak 2027",
+ "coverDate": "2 Ocak 2027 · Cumartesi",
+ "signs": [
+  {
+   "sign": "koc",
+   "text": "Kafanın bir köşesi pazartesi başlayacak işlerde olsa da bu düşünceyi bastırmak yerine on dakikalığına kâğıda dök ve sonra defteri kapat. Güneş'in Oğlak'tan geçişi seni adını duyurmak, bir basamak yukarı çıkmak üzerine düşündürüyor. Öğle kahvesini içerken özgeçmişine bu yıl eklemek istediğin tek satırı hayal et. Partnerinin önerdiği sıradan bir yürüyüşe evet demek, hafta sonunun en sevilen anı olabilir.",
+   "luckyColor": {
+    "name": "Vişne",
+    "hex": "#8E1B2F"
+   },
+   "luckyNumber": 3
+  },
+  {
+   "sign": "boga",
+   "text": "Kitaplığında yarım bıraktığın o kalın kitabı bugün yeniden eline alabilirsin; ikinci denemede sayfalar çok daha kolay akar. Oğlak'taki Güneş senin için öğrenmenin ve uzak diyarların evini aydınlatıyor; küçük bir merak bile bugün büyüyebilir. Kahvaltıdan sonra kısa bir gezi planı yapmak için hafta sonu tam zamanı. Sevgilinle birlikte izleyeceğiniz yabancı bir film, akşamı başka bir dünyaya taşır.",
+   "luckyColor": {
+    "name": "Yosun yeşili",
+    "hex": "#6B7F3A"
+   },
+   "luckyNumber": 10
+  },
+  {
+   "sign": "ikizler",
+   "text": "Yakınlık bugün büyük sözlerle değil, birinin elini tutup hiç konuşmadan yürümekle kurulur. Güneş'in sekizinci evini ısıtması derinleşmek, güvenmek ve biraz da açılmak anlamına geliyor. Ortak hesaplarla ilgili bir belgeyi gözden geçirip düzenlemek sana hafiflik verir. Akşam yemeğini iki kişilik sade bir sofraya çevirmek, kalabalık eğlencelerden daha keyifli olur.",
+   "luckyColor": {
+    "name": "Hardal",
+    "hex": "#D4A72C"
+   },
+   "luckyNumber": 5
+  },
+  {
+   "sign": "yengec",
+   "text": "Partnerinin sık sık andığı küçük bir isteği bugün sessizce gerçekleştir. Güneş karşı burcunda ilerlerken yakınındaki insanların ne hissettiği senin için her zamankinden görünür. Semt pazarına birlikte çıkmak bile tatlı bir uyum yaratabilir. Ortaklık gerektiren bir iş teklifinde cevabını pazartesiye sakla; hafta sonu kafanda olgunlaşsın. Bekârsan bir doğum günü masasında beklenmedik bir göz teması olabilir.",
+   "luckyColor": {
+    "name": "Gümüş",
+    "hex": "#C0C0C8"
+   },
+   "luckyNumber": 8
+  },
+  {
+   "sign": "aslan",
+   "text": "Hafta sonu ritmini baştan kurmak istersen sabah yatağını toplayıp pencereyi açmakla başla; küçük bir düzen büyük bir ferahlık getirir. Güneş altıncı evinde, yani gündelik alışkanlıkların ve iş akışının olduğu alanda. Öğle civarı dolabı ayıklayıp bağışlanacakları bir torbaya koymak keyifli bir temizlik olur. Bir bitkinin saksısını değiştirip yeni toprağa almak evine taze bir soluk katar. Gece erken uyumak yarına armağanın.",
+   "luckyColor": {
+    "name": "Mandalina",
+    "hex": "#F58A1F"
+   },
+   "luckyNumber": 12
+  },
+  {
+   "sign": "basak",
+   "text": "Planları şansa bırakmak bu kez sana iyi gelecek; aklına esen bir sergiye, bir konsere ya da bir atölyeye kendini at. Güneş beşinci evinde parlarken içindeki çocuk oyun, renk ve kahkaha istiyor. İlişkindeysen partnerinle birlikte yeni bir tarif denemek mutfağı eğlenceli bir sahneye çevirir. Yalnızsan bir konser kuyruğunda başlayan şakalaşmayı yarıda kesme. Gün sonunda kendi ellerinle bir şey üretmiş olmak seni gururlandırır.",
+   "luckyColor": {
+    "name": "Fındık",
+    "hex": "#8E6B47"
+   },
+   "luckyNumber": 2
+  }
+ ]
+}

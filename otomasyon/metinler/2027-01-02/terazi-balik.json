@@ -1,0 +1,60 @@
+{
+ "dateLabel": "2 Ocak 2027",
+ "coverDate": "2 Ocak 2027 · Cumartesi",
+ "signs": [
+  {
+   "sign": "terazi",
+   "text": "Çocukken annenin ya da babanın mutfağında öğrendiğin bir yemeği bugün kendi evinde pişirmek, hem sofraya hem kalbine sıcaklık katar. Güneş dördüncü evinden geçerken ev, aile ve aidiyet duygusu gündeminin merkezinde. Öğleden sonra yıllardır dolapta duran bir kutuyu açarsan eski bir mektup ya da fotoğraf seni gülümsetebilir. Evdekilerle küçük bir gerginlik çıkarsa demli bir çayla yumuşat.",
+   "luckyColor": {
+    "name": "Pudra pembesi",
+    "hex": "#EFC6C4"
+   },
+   "luckyNumber": 9
+  },
+  {
+   "sign": "akrep",
+   "text": "Kardeşinle ya da çocukluk arkadaşınla uzun zamandır yapmadığınız bir telefon sohbeti bugün sana beklediğinden çok iyi gelebilir. Güneş üçüncü evini aydınlatırken Ay da bugün senin burcunda; içinden geçenleri söze dökmek her zamankinden kolay. Mahalledeki fırına yürüyüp sıcak simit almak bile güne tatlı bir tempo verir. Aşkta imalı mesajlar yerine açık bir davet daha çok işe yarar.",
+   "luckyColor": {
+    "name": "Vişne çürüğü",
+    "hex": "#5E1224"
+   },
+   "luckyNumber": 6
+  },
+  {
+   "sign": "yay",
+   "text": "Cüzdanındaki fişleri boşaltıp yılbaşı harcamalarına bir göz atmak, cumartesi sabahını sıkıcı değil rahatlatıcı kılabilir. Güneş ikinci evinde, elindekilerin ve kendi değerinin farkına varman için sana alan açıyor. Bu yıl hangi becerinle daha çok övünmek istediğini düşün. Öğleden sonra sevdiğin ama unuttuğun bir parçayı giyip dışarı çık. Sevdiğin kişiyle sade bir ev yemeği, gösterişli bir akşamdan daha tatlı geçer.",
+   "luckyColor": {
+    "name": "Gece mavisi",
+    "hex": "#1F2A5C"
+   },
+   "luckyNumber": 7
+  },
+  {
+   "sign": "oglak",
+   "text": "Aynaya bakıp saçına, tarzına ya da duruşuna küçük bir yenilik yapmak için bugün istekli hissedebilirsin; yılın ikinci günü buna çok uygun. Güneş ve Merkür bugün senin burcunda; söylediklerin kısa ama ağırlıklı çıkıyor. Sabah kendi temponla yapacağın uzun bir yürüyüş kafanı toparlar. İkindi vakti yarım kalmış bir kişisel projeye yarım saat ayırmak içini hafifletir. Sevgilin bugün kararlılığına hayran kalabilir.",
+   "luckyColor": {
+    "name": "Haki",
+    "hex": "#7A7345"
+   },
+   "luckyNumber": 4
+  },
+  {
+   "sign": "kova",
+   "text": "Perdeleri biraz aralık bırakıp cumartesi sabahını yorganın altında bir kitapla geçirmek tam sana göre olabilir. Güneş on ikinci evinde dinlenmeyi, içe dönmeyi ve geride kalanı sindirmeyi destekliyor. Kalabalık bir davete çağrılırsan kısa bir süre uğrayıp erkenden çıkmakta sakınca yok. Öğleden sonra hiç kimseye anlatmadığın bir hayalini deftere yazmak sana cesaret verir. Aşkta şefkatli bir bakış kelimelerden çok şey söyler.",
+   "luckyColor": {
+    "name": "Gökyüzü mavisi",
+    "hex": "#87CEEB"
+   },
+   "luckyNumber": 11
+  },
+  {
+   "sign": "balik",
+   "text": "Grup sohbetinde yılın ilk cumartesi buluşması için kimse adım atmadıysa o mesajı yazan sen ol; küçük bir kahve bile yeter. Güneş'in on birinci evinden geçmesi çevrendeki insanların sana ne kadar iyi geldiğini hatırlatıyor. Bir topluluğun ya da ortak bir projenin parçası olmak bugün içini ısıtır. Öğleden sonra yeni tanıştığın biriyle fikir alışverişi ilham verebilir. Günün en güzel anı yakın bir dostunla kahkaha atarken gelir.",
+   "luckyColor": {
+    "name": "Turkuaz",
+    "hex": "#30D5C8"
+   },
+   "luckyNumber": 1
+  }
+ ]
+}
