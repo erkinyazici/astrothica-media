@@ -1,0 +1,60 @@
+{
+ "dateLabel": "3 Ocak 2027",
+ "coverDate": "3 Ocak 2027 · Pazar",
+ "signs": [
+  {
+   "sign": "terazi",
+   "text": "Mutfakta ev halkıyla birlikte hazırlanan bir pazar kahvaltısı, herkese ait olduğu yeri hatırlatabilir. Güneş Oğlak'ta, haritanın en dibindeki köklerle ve yuvayla ilgili köşede duruyor. Duvarda yıllardır asılı duran bir tabloyu değiştirmek bile evin havasını tazeler. Bir büyüğüne gençliğinde en çok neyi sevdiğini sor; cevabı seni şaşırtabilir. Akşam ailenle eski bir kutu oyununu çıkarmak kahkahayı evin her köşesine yayar.",
+   "luckyColor": {
+    "name": "Şeftali",
+    "hex": "#FFCBA4"
+   },
+   "luckyNumber": 12
+  },
+  {
+   "sign": "akrep",
+   "text": "Komşunla merdivende yapacağın iki dakikalık bir sohbet, mahalle hakkında hiç bilmediğin bir şeyi öğretebilir. Oğlak'tan geçen Güneş sözlerin, yazışmaların ve yakın çevrenin evini hareketlendiriyor. Yarın işe dönmeden önce bekleyen e-postalarına kısa taslak cevaplar hazırla. Yakın bir kasabaya yarım günlük bir kaçamak aklına gelirse plan yapmadan yola çık. Sevdiğin kişiyi bugün sürpriz bir çay molasına davet et.",
+   "luckyColor": {
+    "name": "Kestane",
+    "hex": "#954535"
+   },
+   "luckyNumber": 1
+  },
+  {
+   "sign": "yay",
+   "text": "Dolabında etiketi bile çıkarılmamış bir kıyafet varsa bugün onu giymenin sırası; sahip olduklarını kullanmak yenisini almaktan daha tatmin edici. Bu dönem Güneş'in para ve öz değer alanından geçmesi, neye gerçekten ihtiyacın olduğunu ayırt etmeni kolaylaştırıyor. Ocak için bir harcama sınırı belirleyip telefonuna not al. Akşamüstü bir becerini bir arkadaşına öğret. Aşkta küçük jestler pahalı hediyelerden değerli.",
+   "luckyColor": {
+    "name": "Menekşe",
+    "hex": "#8F5FB8"
+   },
+   "luckyNumber": 3
+  },
+  {
+   "sign": "oglak",
+   "text": "Yeni yılın ilk pazarında kendine bir portre çek; fotoğraftaki kararlı bakış bu yılın sana ne kadar yakışacağını gösterebilir. Yılın bu haftalarında ışık senin üzerinde; aile sofrasında söz sana geldiğinde geri çekilme. Sabah yürüyüşünde kulaklığını çıkarıp kendi düşüncelerine kulak ver. Bir aile büyüğü sana danışırsa ciddiyetini koru ama sıcaklığını da göster. Gece ıhlamur demleyip pencereden sokak lambalarını seyret.",
+   "luckyColor": {
+    "name": "Kurşun",
+    "hex": "#5A5F66"
+   },
+   "luckyNumber": 8
+  },
+  {
+   "sign": "kova",
+   "text": "Telefonu sessize alıp birkaç saat kimseye ulaşılamaz olmak bugün sana bir lüks gibi gelecek. Oğlak'taki Güneş haritanın en gizli köşesini, sessizce taşıdığın duyguların bölgesini aydınlatıyor. Birine sessizce yardım etmek içinde tarif edemediğin bir huzur bırakır. Öğleden sonra kimsenin bilmediği bir kafeye gidip pencere kenarında otur. Gece açık havada birkaç dakika gökyüzüne bakmak hoş bir sürpriz getirebilir.",
+   "luckyColor": {
+    "name": "Buz mavisi",
+    "hex": "#A5D8E6"
+   },
+   "luckyNumber": 5
+  },
+  {
+   "sign": "balik",
+   "text": "Dostlarınla bu yıl birlikte yapılacakların listesini başlatmak sana düşebilir; ilk maddeyi eğlenceli seç. Güneş Oğlak'ta, dostlukların ve geleceğe dair hayallerin evinden geçiyor. Semtinde duyurulan küçük bir etkinliğe katılmak yeni bir çevre kazandırabilir. Yarın işe dönmeden önce eski bir iş arkadaşına hal hatır sor. Sevdiğin kişiyle aynı kitabı okuyup sohbet etmek aranıza yeni bir bağ örer.",
+   "luckyColor": {
+    "name": "Lagün mavisi",
+    "hex": "#4AA3B5"
+   },
+   "luckyNumber": 10
+  }
+ ]
+}
